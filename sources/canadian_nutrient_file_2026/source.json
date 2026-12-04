@@ -1,0 +1,15 @@
+{
+  "dataset_id": "canadian_nutrient_file_2026",
+  "title": "Canadian Nutrient File",
+  "captured_release": "2026",
+  "captured_rows": 5993,
+  "homepage_url": "https://open.canada.ca/data/en/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109",
+  "original_url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/019f2a90-e3a9-489d-b6e1-f74f4ba1d006/download/cnf_fcen_all-files-data_2026.zip",
+  "acquisition": "https",
+  "artifact_ids": [
+    "canadian_nutrient_file_2026"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "All food records in Health Canada’s 2026 bilingual relational release. Nutrient observations and all measure weights retain their published columns. Code, source and nutrient lookup tables are in extra_json. Direct bulk-file link on each row; the online per-food interface is the older 2015 release."
+}

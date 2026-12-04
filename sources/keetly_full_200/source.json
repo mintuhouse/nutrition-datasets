@@ -1,0 +1,15 @@
+{
+  "dataset_id": "keetly_full_200",
+  "title": "Keetly • full_200",
+  "captured_release": "34cea82c9810d1be15ccfb01126a36ae146587e9",
+  "captured_rows": 200,
+  "homepage_url": "https://github.com/kritikachugh/keetly_datasets",
+  "original_url": "https://raw.githubusercontent.com/kritikachugh/keetly_datasets/34cea82c9810d1be15ccfb01126a36ae146587e9/keetly_full_200.csv",
+  "acquisition": "https",
+  "artifact_ids": [
+    "keetly_full_200"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "Original barcode string, photo address, ingredients and nutrition transcription preserved. Compact numeric fields use original label serving. Full and overlapping earlier editions included."
+}

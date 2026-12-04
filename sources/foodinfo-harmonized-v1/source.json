@@ -1,0 +1,15 @@
+{
+  "dataset_id": "foodinfo-harmonized-v1",
+  "title": "Food Info Harmonized Food Composition Dataset (v1): four national databases in a common schema",
+  "captured_release": "1.0.0; 2026-07-24",
+  "captured_rows": 23721,
+  "homepage_url": "https://food-info.org/data-sources",
+  "original_url": "https://zenodo.org/api/records/21527348/files/food-info-harmonized-composition-v1.zip/content",
+  "acquisition": "https",
+  "artifact_ids": [
+    "foodinfo-harmonized-v1"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "Complete published four-source Food Info reference subset. Live six-source catalogue remains larger. All source food rows and constituent nutrient CSV rows retained with their original spelling and units. Per-100-g index exposes direct reported values when present; additional Atwater, kJ, or summation measures are kept in raw detail."
+}

@@ -1,0 +1,16 @@
+{
+  "dataset_id": "swedish_food_agency_20260701_en",
+  "title": "Swedish Food Agency food composition database — en",
+  "captured_release": "2026-07-01",
+  "captured_rows": 2606,
+  "homepage_url": "https://soknaringsinnehall.livsmedelsverket.se/",
+  "original_url": "https://soknaringsinnehall.livsmedelsverket.se/Spara/HamtaHelaDatabasen",
+  "acquisition": "https-and-browser-export",
+  "artifact_ids": [
+    "swedish_food_agency_20260701_en",
+    "swedish_food_agency_20260701_en-api"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "Published national Excel food rows and all nutrient columns in this language, enriched with the entire matching food-list API object and its subresource links. Detailed per-nutrient API endpoints are linked; this import uses the bulk nutrient values."
+}

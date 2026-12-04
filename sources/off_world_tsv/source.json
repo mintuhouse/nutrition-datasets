@@ -1,0 +1,15 @@
+{
+  "dataset_id": "off_world_tsv",
+  "title": "Open Food Facts worldwide food products (English TSV export)",
+  "captured_release": "2026-11-29T10:18:52Z",
+  "captured_rows": 4939304,
+  "homepage_url": "https://world.openfoodfacts.org/data",
+  "original_url": "https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz",
+  "acquisition": "https",
+  "artifact_ids": [
+    "off_world_tsv"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "Publisher export of all worldwide food product records and all published TSV columns. Actual photo binary files, beauty/petfood, MongoDB-only JSON fields and historical revisions are outside this export."
+}

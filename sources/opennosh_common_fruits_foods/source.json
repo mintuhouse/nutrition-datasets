@@ -1,0 +1,16 @@
+{
+  "dataset_id": "opennosh_common_fruits_foods",
+  "title": "opennosh • common-fruits • foods.yaml",
+  "captured_release": "e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53",
+  "captured_rows": 1,
+  "homepage_url": "https://github.com/RujitRaval/opennosh",
+  "original_url": "https://raw.githubusercontent.com/RujitRaval/opennosh/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/common-fruits/foods/foods.yaml",
+  "acquisition": "https",
+  "artifact_ids": [
+    "opennosh-manifest-packs--common-fruits",
+    "opennosh_common_fruits_foods"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "Every food in the pinned YAML file. Includes source and portion details. Metadata from pack.yaml."
+}

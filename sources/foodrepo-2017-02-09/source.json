@@ -1,0 +1,15 @@
+{
+  "dataset_id": "foodrepo-2017-02-09",
+  "title": "Swiss FoodRepo · 2017-02-09",
+  "captured_release": "2017-02-09",
+  "captured_rows": 14814,
+  "homepage_url": "https://github.com/digitalepidemiologylab/foodrepo_api",
+  "original_url": "https://raw.githubusercontent.com/digitalepidemiologylab/foodrepo_api/61b437d948e6c21acfedcc49aa8ff6dde2a1b945/data/all_products_complete_1486637377.json",
+  "acquisition": "https",
+  "artifact_ids": [
+    "foodrepo-2017-02-09"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "Complete publisher archive at this timestamp. Multiple archive dates, complete raw records with all images, typed nutrients, translations and status. Original product id links may no longer resolve following site migration."
+}

@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.upstream/
+upstream-cache/
+downloads/
+release/
+local/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite-journal
+*.sqlite3
+*.sqlite3-*
+*.zip
+*.bundle
+*.partial
+.venv/
+.ruff_cache/
+
+# Reproducible publisher downloads and conversions.
+sources/*/raw/
+sources/*/data/
+sources/*/data.previous/
+.conversion-*/

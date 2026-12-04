@@ -1,0 +1,15 @@
+{
+  "dataset_id": "nutrition5k-cafe2",
+  "title": "Nutrition5k · cafe2",
+  "captured_release": "2021-06-16T05:48:01.343Z",
+  "captured_rows": 238,
+  "homepage_url": "https://github.com/google-research-datasets/Nutrition5k",
+  "original_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/metadata/dish_metadata_cafe2.csv",
+  "acquisition": "https",
+  "artifact_ids": [
+    "nutrition5k-cafe2"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "All original cafeteria plates including incremental and zero-energy scans. Numeric projection uses whole-dish totals. Every component and its printed numeric strings kept in order. Source media are linked rather than embedded."
+}

@@ -1,0 +1,56 @@
+diff --git a/corrections/packsense_india/7464.json b/corrections/packsense_india/7464.json
+new file mode 100644
+index 0000000..6565dce
+--- /dev/null
++++ b/corrections/packsense_india/7464.json
+@@ -0,0 +1,26 @@
++{
++  "format": 1,
++  "target": {
++    "dataset": "packsense_india",
++    "row": 7464,
++    "source_id": "8901262150064",
++    "version": "2026-11-03 / 78b27c016af681e589795988da447ca37ac5ea75",
++    "record_url": "https://world.openfoodfacts.org/product/8901262150064",
++    "download_url": "https://huggingface.co/datasets/PackSense/packsense-india/resolve/78b27c016af681e589795988da447ca37ac5ea75/india_products.csv",
++    "record_sha256": "6abe8a688f1ac90c6a12a1ef4ea22a8c185196bb7086b0dafd93bda92121400c"
++  },
++  "witness_sha256": "cbfacd28cbc257ad41c9e7b0ad3168e2de98e8b2bb92098291f2d3b2aa0821a7",
++  "evidence": [
++    "https://dudhsagardairy.coop/dairy/products/amul-taaza-uht-milk/"
++  ],
++  "reason": "Clarify the searchable display name using the dairy's product family and 1 L pack size. The exact GTIN is supplied by the PackSense source row.",
++  "changes": [
++    {
++      "path": "/index/name",
++      "after": {
++        "exists": true,
++        "value": "Amul Taaza UHT Milk, 1 L"
++      }
++    }
++  ]
++}
+diff --git a/witnesses/packsense_india/7464.json b/witnesses/packsense_india/7464.json
+new file mode 100644
+index 0000000..b13a423
+--- /dev/null
++++ b/witnesses/packsense_india/7464.json
+@@ -0,0 +1,18 @@
++{
++  "format": 1,
++  "target": {
++    "dataset": "packsense_india",
++    "row": 7464,
++    "source_id": "8901262150064",
++    "version": "2026-11-03 / 78b27c016af681e589795988da447ca37ac5ea75",
++    "record_url": "https://world.openfoodfacts.org/product/8901262150064",
++    "download_url": "https://huggingface.co/datasets/PackSense/packsense-india/resolve/78b27c016af681e589795988da447ca37ac5ea75/india_products.csv",
++    "record_sha256": "6abe8a688f1ac90c6a12a1ef4ea22a8c185196bb7086b0dafd93bda92121400c"
++  },
++  "fields": {
++    "/index/name": {
++      "exists": true,
++      "value": "Amul Taaza 1ltr"
++    }
++  }
++}

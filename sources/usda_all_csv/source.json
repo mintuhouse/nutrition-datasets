@@ -1,0 +1,15 @@
+{
+  "dataset_id": "usda_all_csv",
+  "title": "USDA FoodData Central · all-types CSV (incl. historical branded rows and laboratory sub-samples)",
+  "captured_release": "2026-10-29",
+  "captured_rows": 2125085,
+  "homepage_url": "https://fdc.nal.usda.gov/download-datasets/",
+  "original_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_csv_2026-10-29.zip",
+  "acquisition": "https",
+  "artifact_ids": [
+    "usda_all_csv"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "Complete food.csv index. Every master row with all available matching branded_food.csv / food_nutrient.csv rows retained. Group arrays are [first original data ordinal, rows]; arrays follow source header order as set in extra_json. A copy of the entire original ZIP supplies every remaining table, native filenames and source formatting. The JSON representation of individual active food objects is indexed as separate releases."
+}

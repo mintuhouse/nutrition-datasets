@@ -1,0 +1,19 @@
+{
+  "dataset_id": "ciqual_2025_xml",
+  "title": "ANSES Ciqual 2025 — XML source and composition tables",
+  "captured_release": "2025-11-03",
+  "captured_rows": 3484,
+  "homepage_url": "https://doi.org/10.57745/RDMHWY",
+  "original_url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/666249",
+  "acquisition": "https",
+  "artifact_ids": [
+    "ciqual-2025-alim",
+    "ciqual-2025-alim_grp",
+    "ciqual-2025-const",
+    "ciqual-2025-sources",
+    "ciqual_2025_xml"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "Full XML food master, each food paired with every XML nutrient row retaining source references, trace markers, uncertainty and quality fields. Dictionary tables with bibliographic key and citation are in extra_json."
+}

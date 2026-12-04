@@ -1,0 +1,16 @@
+{
+  "dataset_id": "swiss_71_fr",
+  "title": "Swiss Food Composition Database — fr",
+  "captured_release": "7.1 • 2026-07-01",
+  "captured_rows": 1246,
+  "homepage_url": "https://www.naehrwertdaten.ch/fr/telechargement/",
+  "original_url": "https://naehrwertdaten.ch/wp-content/uploads/2026/07/Base_de_donnees_suisse_des_valeurs_nutritives.xlsx",
+  "acquisition": "https",
+  "artifact_ids": [
+    "swiss-food-api-crosswalk",
+    "swiss_71_fr"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "One occurrence per generic or branded food row in the named language workbook. Positional cell arrays preserve repeated column labels, methods, reference IDs, numeric cells, basis and missing values. Headers, dictionary rows and bibliographic references are in extra_json."
+}

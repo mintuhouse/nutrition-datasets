@@ -1,0 +1,15 @@
+{
+  "dataset_id": "ciqual_2025_spreadsheet",
+  "title": "ANSES Ciqual 2025 — French spreadsheet",
+  "captured_release": "2025-11-03",
+  "captured_rows": 3484,
+  "homepage_url": "https://doi.org/10.57745/RDMHWY",
+  "original_url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/666260",
+  "acquisition": "https",
+  "artifact_ids": [
+    "ciqual_2025_spreadsheet"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "Full 2025 spreadsheet, kept as a separate published representation because this version supplies display values while the XML release supplies reference codes and uncertainty metadata. Trace and threshold strings are unchanged in raw cells."
+}

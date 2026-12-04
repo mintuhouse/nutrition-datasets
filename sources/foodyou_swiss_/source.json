@@ -1,0 +1,15 @@
+{
+  "dataset_id": "foodyou_swiss_",
+  "title": "Swiss composition · Food You foodyou-data.csv",
+  "captured_release": "00637df98ef36b6503e796f7d5152275b201022b",
+  "captured_rows": 1190,
+  "homepage_url": "https://github.com/maksimowiczm/FoodYou",
+  "original_url": "https://raw.githubusercontent.com/maksimowiczm/FoodYou/00637df98ef36b6503e796f7d5152275b201022b/app/src/commonMain/composeResources/files/swiss-food-composition-database/data.csv",
+  "acquisition": "https",
+  "artifact_ids": [
+    "foodyou_swiss_"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "Distinct app-distributed CSV. The upstream filename and original strings are retained. Common projection does not infer a mass/volume denominator."
+}

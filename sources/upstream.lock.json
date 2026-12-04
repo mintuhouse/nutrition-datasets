@@ -1,0 +1,956 @@
+{
+  "schema_version": 1,
+  "audited_on": "2026-11-29",
+  "digest_basis": "SHA-256 of the complete original downloaded file bytes, including compression when the filename specifies a container. Workbook sheets sharing one file are recorded together. Separately published equal files remain distinct entries.",
+  "files": [
+    {
+      "id": "canadian_nutrient_file_2026",
+      "dataset_ids": [
+        "canadian_nutrient_file_2026"
+      ],
+      "filename": "cnf_fcen_all-files-data_2026.zip",
+      "format": "zip",
+      "origin_url": "https://open.canada.ca/data/en/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109",
+      "download_url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/019f2a90-e3a9-489d-b6e1-f74f4ba1d006/download/cnf_fcen_all-files-data_2026.zip",
+      "source_version": "2026",
+      "license": "Open Government Licence – Canada",
+      "sha256": "f5faad8977ee6bbdd9d69c8649077cacd87d8658ad200509a4047db1e29edcdd",
+      "size_bytes": 26656195,
+      "access": "https"
+    },
+    {
+      "id": "ciqual-2025-alim",
+      "dataset_ids": [
+        "ciqual_2025_xml"
+      ],
+      "filename": "alim_2025_11_03.xml",
+      "format": "xml",
+      "origin_url": "https://doi.org/10.57745/RDMHWY",
+      "download_url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/666252",
+      "source_version": "2025-11-03",
+      "license": "Licence Ouverte / Etalab 2.0",
+      "sha256": "e0b1de25b3039028205e9d54a96892e403e1b313c2efeb41180fabe132627478",
+      "size_bytes": 1581031,
+      "access": "https"
+    },
+    {
+      "id": "ciqual-2025-alim_grp",
+      "dataset_ids": [
+        "ciqual_2025_xml"
+      ],
+      "filename": "alim_grp_2025_11_03.xml",
+      "format": "xml",
+      "origin_url": "https://doi.org/10.57745/RDMHWY",
+      "download_url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/666250",
+      "source_version": "2025-11-03",
+      "license": "Licence Ouverte / Etalab 2.0",
+      "sha256": "e216928be1001aed15ba1b120405b70a98145da2a1a76026d6e33542bd5e39dc",
+      "size_bytes": 80421,
+      "access": "https"
+    },
+    {
+      "id": "ciqual-2025-const",
+      "dataset_ids": [
+        "ciqual_2025_xml"
+      ],
+      "filename": "const_2025_11_03.xml",
+      "format": "xml",
+      "origin_url": "https://doi.org/10.57745/RDMHWY",
+      "download_url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/666246",
+      "source_version": "2025-11-03",
+      "license": "Licence Ouverte / Etalab 2.0",
+      "sha256": "3a231ea3e9836e4ac0b6ff94511e010210b2523d1b8b486c6b29e211066ba3f3",
+      "size_bytes": 17955,
+      "access": "https"
+    },
+    {
+      "id": "ciqual-2025-sources",
+      "dataset_ids": [
+        "ciqual_2025_xml"
+      ],
+      "filename": "sources_2025_11_03.xml",
+      "format": "xml",
+      "origin_url": "https://doi.org/10.57745/RDMHWY",
+      "download_url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/666248",
+      "source_version": "2025-11-03",
+      "license": "Licence Ouverte / Etalab 2.0",
+      "sha256": "73e6a0c573f88c23f23b4670a016c616edea806b3d92340942cdbdb9b4323137",
+      "size_bytes": 871783,
+      "access": "https"
+    },
+    {
+      "id": "ciqual_2025_spreadsheet",
+      "dataset_ids": [
+        "ciqual_2025_spreadsheet"
+      ],
+      "filename": "Table Ciqual 2025_FR_2025_11_03.xlsx",
+      "format": "xlsx",
+      "origin_url": "https://doi.org/10.57745/RDMHWY",
+      "download_url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/666260",
+      "source_version": "2025-11-03",
+      "license": "Licence Ouverte / Etalab 2.0",
+      "sha256": "5555c572fa3735991298d832d0427788fa69a11b4fd20a5d580d58942369fbb0",
+      "size_bytes": 1541998,
+      "access": "https"
+    },
+    {
+      "id": "ciqual_2025_xml",
+      "dataset_ids": [
+        "ciqual_2025_xml"
+      ],
+      "filename": "compo_2025_11_03.xml",
+      "format": "xml",
+      "origin_url": "https://doi.org/10.57745/RDMHWY",
+      "download_url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/666249",
+      "source_version": "2025-11-03",
+      "license": "Licence Ouverte / Etalab 2.0",
+      "sha256": "8c46a9032ece4eab4ffccc9dfcb0c490ec2f416aa664cc1ee013b241c6bdd4af",
+      "size_bytes": 69243149,
+      "access": "https",
+      "transfer": "ranges",
+      "range_bytes": 2097152
+    },
+    {
+      "id": "codejet-au",
+      "dataset_ids": [
+        "codejet-au"
+      ],
+      "filename": "foods-AU.zip",
+      "format": "zip",
+      "origin_url": "https://github.com/CodeJetNet/food-data/releases/tag/data-20261019-7",
+      "download_url": "https://github.com/CodeJetNet/food-data/releases/download/data-20261019-7/foods-AU.zip",
+      "source_version": "data-20261019-7",
+      "license": "ODbL-1.0",
+      "sha256": "a2bf7bd5fc84292e0e5c1678f5eefb49d24439e4d643f8cc9d564c21fa25d90a",
+      "size_bytes": 12013482,
+      "access": "https"
+    },
+    {
+      "id": "codejet-ca",
+      "dataset_ids": [
+        "codejet-ca"
+      ],
+      "filename": "foods-CA.zip",
+      "format": "zip",
+      "origin_url": "https://github.com/CodeJetNet/food-data/releases/tag/data-20261019-7",
+      "download_url": "https://github.com/CodeJetNet/food-data/releases/download/data-20261019-7/foods-CA.zip",
+      "source_version": "data-20261019-7",
+      "license": "ODbL-1.0",
+      "sha256": "70a641d6d63b9f90148ab19e4feff24e4cadbe9f66ec93d66b71365dc5486ec9",
+      "size_bytes": 15477799,
+      "access": "https"
+    },
+    {
+      "id": "codejet-de",
+      "dataset_ids": [
+        "codejet-de"
+      ],
+      "filename": "foods-DE.zip",
+      "format": "zip",
+      "origin_url": "https://github.com/CodeJetNet/food-data/releases/tag/data-20261019-7",
+      "download_url": "https://github.com/CodeJetNet/food-data/releases/download/data-20261019-7/foods-DE.zip",
+      "source_version": "data-20261019-7",
+      "license": "ODbL-1.0",
+      "sha256": "ae40abe6a728a6bddd075b01f5a26fd200660ab5a36aec77f3f541283f254dfb",
+      "size_bytes": 27658314,
+      "access": "https"
+    },
+    {
+      "id": "codejet-fr",
+      "dataset_ids": [
+        "codejet-fr"
+      ],
+      "filename": "foods-FR.zip",
+      "format": "zip",
+      "origin_url": "https://github.com/CodeJetNet/food-data/releases/tag/data-20261019-7",
+      "download_url": "https://github.com/CodeJetNet/food-data/releases/download/data-20261019-7/foods-FR.zip",
+      "source_version": "data-20261019-7",
+      "license": "ODbL-1.0",
+      "sha256": "bf98c543b3fe8e0f38cb8392d60d2059118c8dba7fe412b0c21cdfcf2f3c1f76",
+      "size_bytes": 74191949,
+      "access": "https"
+    },
+    {
+      "id": "codejet-gb",
+      "dataset_ids": [
+        "codejet-gb"
+      ],
+      "filename": "foods-GB.zip",
+      "format": "zip",
+      "origin_url": "https://github.com/CodeJetNet/food-data/releases/tag/data-20261019-7",
+      "download_url": "https://github.com/CodeJetNet/food-data/releases/download/data-20261019-7/foods-GB.zip",
+      "source_version": "data-20261019-7",
+      "license": "ODbL-1.0",
+      "sha256": "9f6863f7088500c2907db0a904541c3d5e734a319cb441a422f52268a871c3b1",
+      "size_bytes": 19634179,
+      "access": "https"
+    },
+    {
+      "id": "codejet-starter",
+      "dataset_ids": [
+        "codejet-starter"
+      ],
+      "filename": "foods-starter.zip",
+      "format": "zip",
+      "origin_url": "https://github.com/CodeJetNet/food-data/releases/tag/data-20261019-7",
+      "download_url": "https://github.com/CodeJetNet/food-data/releases/download/data-20261019-7/foods-starter.zip",
+      "source_version": "data-20261019-7",
+      "license": "ODbL-1.0",
+      "sha256": "ae7087faececff5c3e3a796cd8b8a4cb222b56c2213118d0a0eeb1f4f936e10f",
+      "size_bytes": 1802094,
+      "access": "https"
+    },
+    {
+      "id": "codejet-us",
+      "dataset_ids": [
+        "codejet-us"
+      ],
+      "filename": "foods-US.zip",
+      "format": "zip",
+      "origin_url": "https://github.com/CodeJetNet/food-data/releases/tag/data-20261019-7",
+      "download_url": "https://github.com/CodeJetNet/food-data/releases/download/data-20261019-7/foods-US.zip",
+      "source_version": "data-20261019-7",
+      "license": "ODbL-1.0",
+      "sha256": "149501f54e4a9a72b753123ff3a70e7a4707a43693c29bb2d1ae94db0a611672",
+      "size_bytes": 81707063,
+      "access": "https"
+    },
+    {
+      "id": "energize_swiss",
+      "dataset_ids": [
+        "energize_swiss"
+      ],
+      "filename": "sfcd.csv",
+      "format": "csv",
+      "origin_url": "https://codeberg.org/epinez/Energize",
+      "download_url": "https://codeberg.org/epinez/Energize/raw/commit/0a45c38f57b99156a7f8410c0d89139f3ed72497/assets/food_databases/sfcd.csv",
+      "source_version": "0a45c38f57b99156a7f8410c0d89139f3ed72497",
+      "license": "Swiss Federal Food Safety and Veterinary Office attribution; https://www.naehrwertdaten.ch/en/downloads/",
+      "sha256": "330f9664b7c08e65ffeffe8ad68b47b8e2a3b8de4468922d324651df84862b63",
+      "size_bytes": 424805,
+      "access": "https"
+    },
+    {
+      "id": "foodinfo-harmonized-v1",
+      "dataset_ids": [
+        "foodinfo-harmonized-v1"
+      ],
+      "filename": "food-info-harmonized-composition-v1.zip",
+      "format": "zip",
+      "origin_url": "https://food-info.org/data-sources",
+      "download_url": "https://zenodo.org/api/records/21527348/files/food-info-harmonized-composition-v1.zip/content",
+      "source_version": "1.0.0; 2026-07-24",
+      "license": "CC-BY-4.0",
+      "sha256": "ee7662e8a4257c1d8ec97567273fc3bc5a88df3ed7681f882f07fe2f0468a259",
+      "size_bytes": 6636083,
+      "access": "https"
+    },
+    {
+      "id": "foodrepo-2017-02-09",
+      "dataset_ids": [
+        "foodrepo-2017-02-09"
+      ],
+      "filename": "all_products_complete_1486637377.json",
+      "format": "json",
+      "origin_url": "https://github.com/digitalepidemiologylab/foodrepo_api",
+      "download_url": "https://raw.githubusercontent.com/digitalepidemiologylab/foodrepo_api/61b437d948e6c21acfedcc49aa8ff6dde2a1b945/data/all_products_complete_1486637377.json",
+      "source_version": "2017-02-09",
+      "license": "CC BY 4.0",
+      "sha256": "8740454680a107139a9e38c5594bfc85f97ff02edb6c5a5c68806dec77aa89f4",
+      "size_bytes": 67803109,
+      "access": "https"
+    },
+    {
+      "id": "foodrepo-2017-02-22",
+      "dataset_ids": [
+        "foodrepo-2017-02-22"
+      ],
+      "filename": "all_products_complete_1487766878.json",
+      "format": "json",
+      "origin_url": "https://github.com/digitalepidemiologylab/foodrepo_api",
+      "download_url": "https://raw.githubusercontent.com/digitalepidemiologylab/foodrepo_api/61b437d948e6c21acfedcc49aa8ff6dde2a1b945/data/all_products_complete_1487766878.json",
+      "source_version": "2017-02-22",
+      "license": "CC BY 4.0",
+      "sha256": "ce631633f3e35ce1c46a707d3d6b795ce9eed61691634e513b2307da0154a6d6",
+      "size_bytes": 70144836,
+      "access": "https"
+    },
+    {
+      "id": "foodrepo-2018-01-08",
+      "dataset_ids": [
+        "foodrepo-2018-01-08"
+      ],
+      "filename": "all_products_complete_1515415329.json",
+      "format": "json",
+      "origin_url": "https://github.com/digitalepidemiologylab/foodrepo_api",
+      "download_url": "https://raw.githubusercontent.com/digitalepidemiologylab/foodrepo_api/61b437d948e6c21acfedcc49aa8ff6dde2a1b945/data/all_products_complete_1515415329.json",
+      "source_version": "2018-01-08",
+      "license": "CC BY 4.0",
+      "sha256": "e5fb00b6918917edc3ae6d787524c68d70e46fcf4794779cf7e17cfe4c249e00",
+      "size_bytes": 94511150,
+      "access": "https"
+    },
+    {
+      "id": "foodyou_swiss_",
+      "dataset_ids": [
+        "foodyou_swiss_"
+      ],
+      "filename": "data.csv",
+      "format": "csv",
+      "origin_url": "https://github.com/maksimowiczm/FoodYou",
+      "download_url": "https://raw.githubusercontent.com/maksimowiczm/FoodYou/00637df98ef36b6503e796f7d5152275b201022b/app/src/commonMain/composeResources/files/swiss-food-composition-database/data.csv",
+      "source_version": "00637df98ef36b6503e796f7d5152275b201022b",
+      "license": "Swiss Federal Food Safety and Veterinary Office attribution; https://www.naehrwertdaten.ch/en/downloads/",
+      "sha256": "3d25209093029525f39d324e96380ba4c9275e06fbf1b8fd0a006e3a4ac44c2b",
+      "size_bytes": 290988,
+      "access": "https"
+    },
+    {
+      "id": "foodyou_swiss_de_de",
+      "dataset_ids": [
+        "foodyou_swiss_de_de"
+      ],
+      "filename": "data-de-DE.csv",
+      "format": "csv",
+      "origin_url": "https://github.com/maksimowiczm/FoodYou",
+      "download_url": "https://raw.githubusercontent.com/maksimowiczm/FoodYou/00637df98ef36b6503e796f7d5152275b201022b/app/src/commonMain/composeResources/files/swiss-food-composition-database/data-de-DE.csv",
+      "source_version": "00637df98ef36b6503e796f7d5152275b201022b",
+      "license": "Swiss Federal Food Safety and Veterinary Office attribution; https://www.naehrwertdaten.ch/en/downloads/",
+      "sha256": "7eaf7b28beaff89de9f82fb3f260a6d9840564d56fd236c7eb6e3497100c1eeb",
+      "size_bytes": 302628,
+      "access": "https"
+    },
+    {
+      "id": "foodyou_swiss_fr_fr",
+      "dataset_ids": [
+        "foodyou_swiss_fr_fr"
+      ],
+      "filename": "data-fr-FR.csv",
+      "format": "csv",
+      "origin_url": "https://github.com/maksimowiczm/FoodYou",
+      "download_url": "https://raw.githubusercontent.com/maksimowiczm/FoodYou/00637df98ef36b6503e796f7d5152275b201022b/app/src/commonMain/composeResources/files/swiss-food-composition-database/data-fr-FR.csv",
+      "source_version": "00637df98ef36b6503e796f7d5152275b201022b",
+      "license": "Swiss Federal Food Safety and Veterinary Office attribution; https://www.naehrwertdaten.ch/en/downloads/",
+      "sha256": "2c1197d141d45ca9946f5c3fbf8080aa26e38fef43447321db6a8bf1917a136b",
+      "size_bytes": 306145,
+      "access": "https"
+    },
+    {
+      "id": "foodyou_swiss_it_it",
+      "dataset_ids": [
+        "foodyou_swiss_it_it"
+      ],
+      "filename": "data-it-IT.csv",
+      "format": "csv",
+      "origin_url": "https://github.com/maksimowiczm/FoodYou",
+      "download_url": "https://raw.githubusercontent.com/maksimowiczm/FoodYou/00637df98ef36b6503e796f7d5152275b201022b/app/src/commonMain/composeResources/files/swiss-food-composition-database/data-it-IT.csv",
+      "source_version": "00637df98ef36b6503e796f7d5152275b201022b",
+      "license": "Swiss Federal Food Safety and Veterinary Office attribution; https://www.naehrwertdaten.ch/en/downloads/",
+      "sha256": "515a64e4437c0a589d229d825e858ea2c0fe12a5341b60b70d0bcf8fd1921524",
+      "size_bytes": 306569,
+      "access": "https"
+    },
+    {
+      "id": "german_bls_4_0",
+      "dataset_ids": [
+        "german_bls_4_0"
+      ],
+      "filename": "BLS_4_0_2025_DE.zip",
+      "format": "zip",
+      "origin_url": "https://blsdb.de/download",
+      "download_url": "https://blsdb.de/assets/uploads/BLS_4_0_2025_DE.zip",
+      "source_version": "4.0 • 2025",
+      "license": "CC BY 4.0",
+      "sha256": "12b7a6ba62807ec9b301eb276f897dc85f99b2292311618dec3749a12d984c91",
+      "size_bytes": 14263306,
+      "access": "browser-export",
+      "notes": "Open the BLS download page for its time-limited URL, download the original archive, then verify the archive locally. No temporary token is stored in Git."
+    },
+    {
+      "id": "katori_india",
+      "dataset_ids": [
+        "katori_india"
+      ],
+      "filename": "katori-indian-food-dataset.csv",
+      "format": "csv",
+      "origin_url": "https://getkatori.com/data",
+      "download_url": "https://getkatori.com/katori-indian-food-dataset.csv",
+      "source_version": "2026-11 published data, retrieved 2026-11-29",
+      "license": "CC BY 4.0",
+      "sha256": "b5644e658d8c48ea8ccc5e20de5083218dfb65568081f91e62a8c1295c658d78",
+      "size_bytes": 27053,
+      "access": "https"
+    },
+    {
+      "id": "keetly_core_65",
+      "dataset_ids": [
+        "keetly_core_65"
+      ],
+      "filename": "keetly_core_65.csv",
+      "format": "csv",
+      "origin_url": "https://github.com/kritikachugh/keetly_datasets",
+      "download_url": "https://raw.githubusercontent.com/kritikachugh/keetly_datasets/34cea82c9810d1be15ccfb01126a36ae146587e9/keetly_core_65.csv",
+      "source_version": "34cea82c9810d1be15ccfb01126a36ae146587e9",
+      "license": "CC0 1.0",
+      "sha256": "adc50ed881d81768b674b5deb6f2dc2346a8b048079cdff29938cb416b1616eb",
+      "size_bytes": 72531,
+      "access": "https"
+    },
+    {
+      "id": "keetly_full_200",
+      "dataset_ids": [
+        "keetly_full_200"
+      ],
+      "filename": "keetly_full_200.csv",
+      "format": "csv",
+      "origin_url": "https://github.com/kritikachugh/keetly_datasets",
+      "download_url": "https://raw.githubusercontent.com/kritikachugh/keetly_datasets/34cea82c9810d1be15ccfb01126a36ae146587e9/keetly_full_200.csv",
+      "source_version": "34cea82c9810d1be15ccfb01126a36ae146587e9",
+      "license": "ODbL 1.0 database; contributor and DbCL upstream row rights vary",
+      "sha256": "8cbfc5764a20c7be90b14f403d1b9a7fcca8d79f314555335938821340f77477",
+      "size_bytes": 196546,
+      "access": "https"
+    },
+    {
+      "id": "mendeley_india_packaged_1",
+      "dataset_ids": [
+        "mendeley_india_packaged_1"
+      ],
+      "filename": "packaged_foods_india.csv",
+      "format": "csv",
+      "origin_url": "https://data.mendeley.com/datasets/rhswn9z9xr/1",
+      "download_url": "https://data.mendeley.com/public-files/datasets/rhswn9z9xr/files/e0b16335-a9ac-4fee-8b68-70fe7b421952/file_downloaded",
+      "source_version": "v1 (2026-06-23)",
+      "license": "CC BY 4.0",
+      "sha256": "f64832743d4918c428aab31fb8a3681cd2dee89f3c5f305185ec0edfabe8f303",
+      "size_bytes": 331383,
+      "access": "https"
+    },
+    {
+      "id": "mendeley_india_packaged_2",
+      "dataset_ids": [
+        "mendeley_india_packaged_2"
+      ],
+      "filename": "packaged_foods_india-Ieivcg.csv",
+      "format": "csv",
+      "origin_url": "https://data.mendeley.com/datasets/rhswn9z9xr/1",
+      "download_url": "https://data.mendeley.com/public-files/datasets/rhswn9z9xr/files/94594314-2a56-4a69-bd0d-00d4195e49e1/file_downloaded",
+      "source_version": "v1 (2026-06-23)",
+      "license": "CC BY 4.0",
+      "sha256": "f64832743d4918c428aab31fb8a3681cd2dee89f3c5f305185ec0edfabe8f303",
+      "size_bytes": 331383,
+      "access": "https"
+    },
+    {
+      "id": "nutrition5k-cafe1",
+      "dataset_ids": [
+        "nutrition5k-cafe1"
+      ],
+      "filename": "dish_metadata_cafe1.csv",
+      "format": "csv",
+      "origin_url": "https://github.com/google-research-datasets/Nutrition5k",
+      "download_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/metadata/dish_metadata_cafe1.csv",
+      "source_version": "2021-06-16T05:48:01.692Z",
+      "license": "CC BY 4.0",
+      "sha256": "881df31f27c2343d0ce219964527e0796f6ddadd60701ce6840fa801e8c2a960",
+      "size_bytes": 2206282,
+      "access": "https"
+    },
+    {
+      "id": "nutrition5k-cafe2",
+      "dataset_ids": [
+        "nutrition5k-cafe2"
+      ],
+      "filename": "dish_metadata_cafe2.csv",
+      "format": "csv",
+      "origin_url": "https://github.com/google-research-datasets/Nutrition5k",
+      "download_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/metadata/dish_metadata_cafe2.csv",
+      "source_version": "2021-06-16T05:48:01.343Z",
+      "license": "CC BY 4.0",
+      "sha256": "ef9f800d7b9c2e7e9a9e7cda5cbb4cfe51c760a8c1af4c05786ccf051bf5d77d",
+      "size_bytes": 101817,
+      "access": "https"
+    },
+    {
+      "id": "nutrition5k-ingredients",
+      "dataset_ids": [
+        "nutrition5k-ingredients"
+      ],
+      "filename": "ingredients_metadata.csv",
+      "format": "csv",
+      "origin_url": "https://github.com/google-research-datasets/Nutrition5k",
+      "download_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/metadata/ingredients_metadata.csv",
+      "source_version": "2021-06-16T05:48:01.267Z",
+      "license": "CC BY 4.0",
+      "sha256": "87a9bbd1fd2e28f09f16305a04946ddbe31eb7d9d03686d7e2fb3d8f19f3effb",
+      "size_bytes": 21540,
+      "access": "https"
+    },
+    {
+      "id": "off_world_tsv",
+      "dataset_ids": [
+        "off_world_tsv"
+      ],
+      "filename": "en.openfoodfacts.org.products.csv.gz",
+      "format": "csv.gz",
+      "origin_url": "https://world.openfoodfacts.org/data",
+      "download_url": "https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz",
+      "source_version": "2026-11-29T10:18:52Z",
+      "license": "ODbL 1.0 database; DbCL 1.0 individual contents",
+      "sha256": "878f5833602f8ae52729428230f1b312e77416c90a9d53981873299a0c573b83",
+      "size_bytes": 1546268645,
+      "access": "https",
+      "notes": "The published endpoint rolls forward. Future bytes that differ fail validation. The SQLite archive preserves the original decompressed TSV for this snapshot.",
+      "transfer": "ranges",
+      "range_bytes": 4194304,
+      "range_query": true,
+      "etag": "\"6a1cd2181117913f6576c858214a8f06-295\""
+    },
+    {
+      "id": "opennosh-manifest-packs--common-fruits",
+      "dataset_ids": [
+        "opennosh_common_fruits_foods"
+      ],
+      "filename": "pack.yaml",
+      "format": "yaml",
+      "origin_url": "https://github.com/RujitRaval/opennosh",
+      "download_url": "https://raw.githubusercontent.com/RujitRaval/opennosh/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/common-fruits/pack.yaml",
+      "source_version": "e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53",
+      "license": "CC0 1.0 original pack; per-row source licences retained",
+      "sha256": "9952efd3dd688c132f7589abbb73c04916367446516414e8f3047e7882bf1e5a",
+      "size_bytes": 222,
+      "access": "https"
+    },
+    {
+      "id": "opennosh-manifest-packs--common-vegetarian-proteins",
+      "dataset_ids": [
+        "opennosh_common_vegetarian_proteins_foods"
+      ],
+      "filename": "pack.yaml",
+      "format": "yaml",
+      "origin_url": "https://github.com/RujitRaval/opennosh",
+      "download_url": "https://raw.githubusercontent.com/RujitRaval/opennosh/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/common-vegetarian-proteins/pack.yaml",
+      "source_version": "e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53",
+      "license": "CC0 1.0 original pack; per-row source licences retained",
+      "sha256": "f387beb185b428b4882ec9f6cadd2b31f55f11ece73db1a271c586a0ee0fd70b",
+      "size_bytes": 284,
+      "access": "https"
+    },
+    {
+      "id": "opennosh-manifest-packs--gujarati-home-cooking",
+      "dataset_ids": [
+        "opennosh_gujarati_home_cooking_foods"
+      ],
+      "filename": "pack.yaml",
+      "format": "yaml",
+      "origin_url": "https://github.com/RujitRaval/opennosh",
+      "download_url": "https://raw.githubusercontent.com/RujitRaval/opennosh/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/gujarati-home-cooking/pack.yaml",
+      "source_version": "e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53",
+      "license": "CC0 1.0 original pack; per-row source licences retained",
+      "sha256": "f039a3330a46c458323ec0c7af25d3f03b3d8a94204851cdd8c74066148b4a1b",
+      "size_bytes": 291,
+      "access": "https"
+    },
+    {
+      "id": "opennosh-manifest-packs--indian-staples-north",
+      "dataset_ids": [
+        "opennosh_indian_staples_north_foods"
+      ],
+      "filename": "pack.yaml",
+      "format": "yaml",
+      "origin_url": "https://github.com/RujitRaval/opennosh",
+      "download_url": "https://raw.githubusercontent.com/RujitRaval/opennosh/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/indian-staples-north/pack.yaml",
+      "source_version": "e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53",
+      "license": "CC0 1.0 original pack; per-row source licences retained",
+      "sha256": "b3c37501853ee6649b1efbdb9702d17e9b1d063fd465b66486b9e97f8f787885",
+      "size_bytes": 275,
+      "access": "https"
+    },
+    {
+      "id": "opennosh-manifest-packs--indian-sweets",
+      "dataset_ids": [
+        "opennosh_indian_sweets_haldirams_baklava_mix_dry_fruit_tart",
+        "opennosh_indian_sweets_haldirams_orange_burfee"
+      ],
+      "filename": "pack.yaml",
+      "format": "yaml",
+      "origin_url": "https://github.com/RujitRaval/opennosh",
+      "download_url": "https://raw.githubusercontent.com/RujitRaval/opennosh/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/indian-sweets/pack.yaml",
+      "source_version": "e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53",
+      "license": "CC0 1.0 original pack; per-row source licences retained",
+      "sha256": "1909bbce1a3bd4ac550170524e144f076af64246a73c8cf19c3a990dd82978bc",
+      "size_bytes": 228,
+      "access": "https"
+    },
+    {
+      "id": "opennosh-manifest-packs--supplements-and-powders",
+      "dataset_ids": [
+        "opennosh_supplements_and_powders_foods"
+      ],
+      "filename": "pack.yaml",
+      "format": "yaml",
+      "origin_url": "https://github.com/RujitRaval/opennosh",
+      "download_url": "https://raw.githubusercontent.com/RujitRaval/opennosh/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/supplements-and-powders/pack.yaml",
+      "source_version": "e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53",
+      "license": "CC0 1.0 original pack; per-row source licences retained",
+      "sha256": "32d9883cc8eafb941aab3d575bc5718ab6d358f5f03056508bc04292f64a732d",
+      "size_bytes": 273,
+      "access": "https"
+    },
+    {
+      "id": "opennosh_common_fruits_foods",
+      "dataset_ids": [
+        "opennosh_common_fruits_foods"
+      ],
+      "filename": "foods.yaml",
+      "format": "yaml",
+      "origin_url": "https://github.com/RujitRaval/opennosh",
+      "download_url": "https://raw.githubusercontent.com/RujitRaval/opennosh/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/common-fruits/foods/foods.yaml",
+      "source_version": "e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53",
+      "license": "CC0 1.0 original pack; per-row source licences retained",
+      "sha256": "65bddaf7331a3459280debd666ceb8494999eafecb5b7162ef335477a08c3043",
+      "size_bytes": 631,
+      "access": "https"
+    },
+    {
+      "id": "opennosh_common_vegetarian_proteins_foods",
+      "dataset_ids": [
+        "opennosh_common_vegetarian_proteins_foods"
+      ],
+      "filename": "foods.yaml",
+      "format": "yaml",
+      "origin_url": "https://github.com/RujitRaval/opennosh",
+      "download_url": "https://raw.githubusercontent.com/RujitRaval/opennosh/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/common-vegetarian-proteins/foods/foods.yaml",
+      "source_version": "e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53",
+      "license": "CC0 1.0 original pack; per-row source licences retained",
+      "sha256": "dccc981d5469657e256e1cde55795f49641dca3bfdbc2eb2794cc8c161510a83",
+      "size_bytes": 24999,
+      "access": "https"
+    },
+    {
+      "id": "opennosh_gujarati_home_cooking_foods",
+      "dataset_ids": [
+        "opennosh_gujarati_home_cooking_foods"
+      ],
+      "filename": "foods.yaml",
+      "format": "yaml",
+      "origin_url": "https://github.com/RujitRaval/opennosh",
+      "download_url": "https://raw.githubusercontent.com/RujitRaval/opennosh/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/gujarati-home-cooking/foods/foods.yaml",
+      "source_version": "e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53",
+      "license": "CC0 1.0 original pack; per-row source licences retained",
+      "sha256": "d30fb313781f3a1573edb563e5676507abf7827a05677f0399959dad0d99cf2a",
+      "size_bytes": 40089,
+      "access": "https"
+    },
+    {
+      "id": "opennosh_indian_staples_north_foods",
+      "dataset_ids": [
+        "opennosh_indian_staples_north_foods"
+      ],
+      "filename": "foods.yaml",
+      "format": "yaml",
+      "origin_url": "https://github.com/RujitRaval/opennosh",
+      "download_url": "https://raw.githubusercontent.com/RujitRaval/opennosh/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/indian-staples-north/foods/foods.yaml",
+      "source_version": "e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53",
+      "license": "CC0 1.0 original pack; per-row source licences retained",
+      "sha256": "686e4fb4c8ced939a58d724fb0ec02e9cd25ed1712692bafe906b8872290922a",
+      "size_bytes": 47202,
+      "access": "https"
+    },
+    {
+      "id": "opennosh_indian_sweets_haldirams_baklava_mix_dry_fruit_tart",
+      "dataset_ids": [
+        "opennosh_indian_sweets_haldirams_baklava_mix_dry_fruit_tart"
+      ],
+      "filename": "haldirams-baklava-mix-dry-fruit-tart.yaml",
+      "format": "yaml",
+      "origin_url": "https://github.com/RujitRaval/opennosh",
+      "download_url": "https://raw.githubusercontent.com/RujitRaval/opennosh/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/indian-sweets/foods/haldirams-baklava-mix-dry-fruit-tart.yaml",
+      "source_version": "e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53",
+      "license": "CC0 1.0 original pack; per-row source licences retained",
+      "sha256": "ff507c9e1611671aee8d514dd9d2cad4fbd7f927ec7bf482e08f990819a68a61",
+      "size_bytes": 947,
+      "access": "https"
+    },
+    {
+      "id": "opennosh_indian_sweets_haldirams_orange_burfee",
+      "dataset_ids": [
+        "opennosh_indian_sweets_haldirams_orange_burfee"
+      ],
+      "filename": "haldirams-orange-burfee.yaml",
+      "format": "yaml",
+      "origin_url": "https://github.com/RujitRaval/opennosh",
+      "download_url": "https://raw.githubusercontent.com/RujitRaval/opennosh/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/indian-sweets/foods/haldirams-orange-burfee.yaml",
+      "source_version": "e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53",
+      "license": "CC0 1.0 original pack; per-row source licences retained",
+      "sha256": "231c4a799059715fc35d1d511220de3d1d3a01e192b8ae240d003066e16cbec0",
+      "size_bytes": 1123,
+      "access": "https"
+    },
+    {
+      "id": "opennosh_supplements_and_powders_foods",
+      "dataset_ids": [
+        "opennosh_supplements_and_powders_foods"
+      ],
+      "filename": "foods.yaml",
+      "format": "yaml",
+      "origin_url": "https://github.com/RujitRaval/opennosh",
+      "download_url": "https://raw.githubusercontent.com/RujitRaval/opennosh/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/supplements-and-powders/foods/foods.yaml",
+      "source_version": "e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53",
+      "license": "CC0 1.0 original pack; per-row source licences retained",
+      "sha256": "583091b696e8e52d8243bbe77211b264226ac16147789df8c59c317b80840c0e",
+      "size_bytes": 20371,
+      "access": "https"
+    },
+    {
+      "id": "packsense_india",
+      "dataset_ids": [
+        "packsense_india"
+      ],
+      "filename": "india_products.csv",
+      "format": "csv",
+      "origin_url": "https://huggingface.co/datasets/PackSense/packsense-india",
+      "download_url": "https://huggingface.co/datasets/PackSense/packsense-india/resolve/78b27c016af681e589795988da447ca37ac5ea75/india_products.csv",
+      "source_version": "2026-11-03 / 78b27c016af681e589795988da447ca37ac5ea75",
+      "license": "ODbL 1.0 database; DbCL contents",
+      "sha256": "9007b7a48fe9bc129e6a90a6fc7dfb4dfdcb6a72f53b3a3aabc74eda0d5d1951",
+      "size_bytes": 5657152,
+      "access": "https"
+    },
+    {
+      "id": "swedish_food_agency_20260701_en",
+      "dataset_ids": [
+        "swedish_food_agency_20260701_en"
+      ],
+      "filename": "Swedish-food-table-en.xlsx",
+      "format": "xlsx",
+      "origin_url": "https://soknaringsinnehall.livsmedelsverket.se/",
+      "download_url": "https://soknaringsinnehall.livsmedelsverket.se/Spara/HamtaHelaDatabasen",
+      "source_version": "2026-07-01",
+      "license": "CC BY 4.0 (Livsmedelsverket / Swedish Food Agency)",
+      "sha256": "5fcc3cb635278aa5bfd842772946cb4463a4aab96c0e870f56b0d87243bef8e9",
+      "size_bytes": 680196,
+      "access": "browser-export",
+      "notes": "Use the Swedish Food Agency spreadsheet export in this language. The publisher generates this workbook using a POST request. Exact bytes can change when regenerated; use the original copy if available. The source API metadata export is listed separately."
+    },
+    {
+      "id": "swedish_food_agency_20260701_en-api",
+      "dataset_ids": [
+        "swedish_food_agency_20260701_en"
+      ],
+      "filename": "se-api-en.json",
+      "format": "json",
+      "origin_url": "https://soknaringsinnehall.livsmedelsverket.se/",
+      "download_url": "https://dataportal.livsmedelsverket.se/livsmedel/api/v1/livsmedel?limit=5000&sprak=2",
+      "source_version": "2026-07-01",
+      "license": "CC BY 4.0 (Livsmedelsverket / Swedish Food Agency)",
+      "sha256": "6b9209701bbff72c71465e9f72e1f3f28c7ac45bdbc17627768b1901c8b3c37f",
+      "size_bytes": 1488725,
+      "access": "https"
+    },
+    {
+      "id": "swedish_food_agency_20260701_sv",
+      "dataset_ids": [
+        "swedish_food_agency_20260701_sv"
+      ],
+      "filename": "Swedish-food-table-sv.xlsx",
+      "format": "xlsx",
+      "origin_url": "https://soknaringsinnehall.livsmedelsverket.se/",
+      "download_url": "https://soknaringsinnehall.livsmedelsverket.se/Spara/HamtaHelaDatabasen",
+      "source_version": "2026-07-01",
+      "license": "CC BY 4.0 (Livsmedelsverket / Swedish Food Agency)",
+      "sha256": "b415528f3d0f683190c9c0050f291176bf16c0abdec935daf2af969783911226",
+      "size_bytes": 678355,
+      "access": "browser-export",
+      "notes": "Use the Swedish Food Agency spreadsheet export in this language. The publisher generates this workbook using a POST request. Exact bytes can change when regenerated; use the original copy if available. The source API metadata export is listed separately."
+    },
+    {
+      "id": "swedish_food_agency_20260701_sv-api",
+      "dataset_ids": [
+        "swedish_food_agency_20260701_sv"
+      ],
+      "filename": "se-api-sv.json",
+      "format": "json",
+      "origin_url": "https://soknaringsinnehall.livsmedelsverket.se/",
+      "download_url": "https://dataportal.livsmedelsverket.se/livsmedel/api/v1/livsmedel?limit=5000&sprak=1",
+      "source_version": "2026-07-01",
+      "license": "CC BY 4.0 (Livsmedelsverket / Swedish Food Agency)",
+      "sha256": "aedede910372fae3740d7de0600d60140240c0b00835f3d55681c27086e2b13e",
+      "size_bytes": 1470925,
+      "access": "https"
+    },
+    {
+      "id": "swiss-food-api-crosswalk",
+      "dataset_ids": [
+        "swiss_71_de",
+        "swiss_71_en",
+        "swiss_71_fr",
+        "swiss_71_it"
+      ],
+      "filename": "swiss-food-api-crosswalk.json",
+      "format": "json",
+      "origin_url": "https://www.naehrwertdaten.ch/en/downloads/",
+      "download_url": "https://api.webapp.prod.blv.foodcase-services.com/BLV_WebApp_WS/webresources/BLV-api/foods?limit=10000&lang=en",
+      "source_version": "API snapshot retrieved 2026-11-29",
+      "license": "FSVO: free use with acknowledgement",
+      "sha256": "247b1c0c7c2b29359fba1a5d4cf48f9a3dbcc4ed685e7c51d55ac6437c14b8d9",
+      "size_bytes": 193047,
+      "access": "https",
+      "notes": "API list used for joining workbook food IDs to publisher product pages. The API endpoint can roll forward independently of workbook releases."
+    },
+    {
+      "id": "swiss_71_de",
+      "dataset_ids": [
+        "swiss_71_de"
+      ],
+      "filename": "Schweizer_Nahrwertdatenbank.xlsx",
+      "format": "xlsx",
+      "origin_url": "https://www.naehrwertdaten.ch/de/downloads/",
+      "download_url": "https://naehrwertdaten.ch/wp-content/uploads/2026/07/Schweizer_Nahrwertdatenbank.xlsx",
+      "source_version": "7.1 • 2026-07-01",
+      "license": "FSVO: free use with acknowledgement",
+      "sha256": "f4bb854944ef811f9b8463984389f8121e73278c4fd24fc3e8d16336cb711270",
+      "size_bytes": 941213,
+      "access": "https"
+    },
+    {
+      "id": "swiss_71_en",
+      "dataset_ids": [
+        "swiss_71_en"
+      ],
+      "filename": "Swiss_food_composition_database.xlsx",
+      "format": "xlsx",
+      "origin_url": "https://www.naehrwertdaten.ch/en/downloads/",
+      "download_url": "https://naehrwertdaten.ch/wp-content/uploads/2026/07/Swiss_food_composition_database.xlsx",
+      "source_version": "7.1 • 2026-07-01",
+      "license": "FSVO: free use with acknowledgement",
+      "sha256": "323bae2eecd639d2c3b3bf3797d30b1426ccb0253fb62810f522778b38089196",
+      "size_bytes": 1014249,
+      "access": "https"
+    },
+    {
+      "id": "swiss_71_fr",
+      "dataset_ids": [
+        "swiss_71_fr"
+      ],
+      "filename": "Base_de_donnees_suisse_des_valeurs_nutritives.xlsx",
+      "format": "xlsx",
+      "origin_url": "https://www.naehrwertdaten.ch/fr/telechargement/",
+      "download_url": "https://naehrwertdaten.ch/wp-content/uploads/2026/07/Base_de_donnees_suisse_des_valeurs_nutritives.xlsx",
+      "source_version": "7.1 • 2026-07-01",
+      "license": "FSVO: free use with acknowledgement",
+      "sha256": "1692aa241728f25d4823a6c97bb36c393f7f64173a00a8ed4175b1bf926a5405",
+      "size_bytes": 916243,
+      "access": "https"
+    },
+    {
+      "id": "swiss_71_it",
+      "dataset_ids": [
+        "swiss_71_it"
+      ],
+      "filename": "Banca_dati_svizzera_dei_valori_nutritivi.xlsx",
+      "format": "xlsx",
+      "origin_url": "https://www.naehrwertdaten.ch/it/downloads/",
+      "download_url": "https://naehrwertdaten.ch/wp-content/uploads/2026/07/Banca_dati_svizzera_dei_valori_nutritivi.xlsx",
+      "source_version": "7.1 • 2026-07-01",
+      "license": "FSVO: free use with acknowledgement",
+      "sha256": "7427ce03b3d20a0e676935c5bc6c06152b5e1f204e845afbe45d311abddeae23",
+      "size_bytes": 922789,
+      "access": "https"
+    },
+    {
+      "id": "usda_all_csv",
+      "dataset_ids": [
+        "usda_all_csv"
+      ],
+      "filename": "FoodData_Central_csv_2026-10-29.zip",
+      "format": "zip",
+      "origin_url": "https://fdc.nal.usda.gov/download-datasets/",
+      "download_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_csv_2026-10-29.zip",
+      "source_version": "2026-10-29",
+      "license": "CC0-1.0 / U.S. government public domain",
+      "sha256": "23747de62bb5ad1bce2365c96397a152419accbb3044b1db02954e96eea316c1",
+      "size_bytes": 484700676,
+      "access": "https"
+    },
+    {
+      "id": "usda_branded_json",
+      "dataset_ids": [
+        "usda_branded_json"
+      ],
+      "filename": "FoodData_Central_branded_food_json_2026-10-29.zip",
+      "format": "zip",
+      "origin_url": "https://fdc.nal.usda.gov/download-datasets/",
+      "download_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_branded_food_json_2026-10-29.zip",
+      "source_version": "2026-10-29",
+      "license": "CC0-1.0 / U.S. government public domain",
+      "sha256": "149e0bce3477e90953d90b65b1af69b16407bfadc86926a9f4e16ba7dc227f4e",
+      "size_bytes": 195941393,
+      "access": "https"
+    },
+    {
+      "id": "usda_fndds_json",
+      "dataset_ids": [
+        "usda_fndds_json"
+      ],
+      "filename": "FoodData_Central_survey_food_json_2024-10-31.zip",
+      "format": "zip",
+      "origin_url": "https://fdc.nal.usda.gov/download-datasets/",
+      "download_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_json_2024-10-31.zip",
+      "source_version": "2024-10-31",
+      "license": "CC0-1.0 / U.S. government public domain",
+      "sha256": "dfb06ae7ddc397ccd570b91c14b75438ab2ba39f64f22d321f61d4a52a77f3eb",
+      "size_bytes": 3835292,
+      "access": "https"
+    },
+    {
+      "id": "usda_foundation_json",
+      "dataset_ids": [
+        "usda_foundation_json"
+      ],
+      "filename": "FoodData_Central_foundation_food_json_2026-10-29.zip",
+      "format": "zip",
+      "origin_url": "https://fdc.nal.usda.gov/download-datasets/",
+      "download_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_json_2026-10-29.zip",
+      "source_version": "2026-10-29",
+      "license": "CC0-1.0 / U.S. government public domain",
+      "sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+      "size_bytes": 696866,
+      "access": "https"
+    },
+    {
+      "id": "usda_sr_json",
+      "dataset_ids": [
+        "usda_sr_json"
+      ],
+      "filename": "FoodData_Central_sr_legacy_food_json_2018-04.zip",
+      "format": "zip",
+      "origin_url": "https://fdc.nal.usda.gov/download-datasets/",
+      "download_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_json_2018-04.zip",
+      "source_version": "2018-04",
+      "license": "CC0-1.0 / U.S. government public domain",
+      "sha256": "0fe8ae486a2c8eb42cb96413f058deb51863a46c8fb8eeb4b1fb45006dd338ef",
+      "size_bytes": 13456312,
+      "access": "https"
+    }
+  ],
+  "without_public_file": [
+    {
+      "dataset_id": "foodledger_india",
+      "reason": "Private prior project bundle. Use your authorized local copy or extract the retained records from SQLite. No private link is published here."
+    },
+    {
+      "dataset_id": "foodledger_sqlite_india",
+      "reason": "Private prior project bundle. Use your authorized local copy or extract the retained records from SQLite. No private link is published here."
+    },
+    {
+      "dataset_id": "foodledger_starter",
+      "reason": "Private prior project bundle. Use your authorized local copy or extract the retained records from SQLite. No private link is published here."
+    },
+    {
+      "dataset_id": "usda_experimental_api",
+      "origin_url": "https://fdc.nal.usda.gov/Experimental_Foods_Documentation/",
+      "reason": "API responses were assembled from batches. A stable downloadable response archive was unavailable. The food-level experimental records are retained in SQLite."
+    }
+  ]
+}

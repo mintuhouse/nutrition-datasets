@@ -1,0 +1,15 @@
+{
+  "dataset_id": "packsense_india",
+  "title": "PackSense India • Open Food Facts snapshot",
+  "captured_release": "2026-11-03 / 78b27c016af681e589795988da447ca37ac5ea75",
+  "captured_rows": 25209,
+  "homepage_url": "https://huggingface.co/datasets/PackSense/packsense-india",
+  "original_url": "https://huggingface.co/datasets/PackSense/packsense-india/resolve/78b27c016af681e589795988da447ca37ac5ea75/india_products.csv",
+  "acquisition": "https",
+  "artifact_ids": [
+    "packsense_india"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "All CSV rows and 36 fields. Includes unnamed, invalid-checksum and incomplete records. Nutrient basis and preparation reproduced when present."
+}

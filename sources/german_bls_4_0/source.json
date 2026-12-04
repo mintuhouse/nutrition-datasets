@@ -1,0 +1,15 @@
+{
+  "dataset_id": "german_bls_4_0",
+  "title": "Bundeslebensmittelschlüssel (Germany) BLS 4.0",
+  "captured_release": "4.0 • 2025",
+  "captured_rows": 7140,
+  "homepage_url": "https://blsdb.de/download",
+  "original_url": "https://blsdb.de/assets/uploads/BLS_4_0_2025_DE.zip",
+  "acquisition": "browser-export",
+  "artifact_ids": [
+    "german_bls_4_0"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "Max Rubner-Institut (2025), Karlsruhe. DOI 10.25826/Data20251217-134202-0. One occurrence per original food. All 418 columns including per-nutrient derivations and references retained as positional cells with headers in extra_json. The bulk endpoint issues a temporary link, so record_url links to the durable download landing page."
+}

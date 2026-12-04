@@ -1,0 +1,15 @@
+{
+  "dataset_id": "mendeley_india_packaged_2",
+  "title": "Indian Packaged Foods Nutritional Composition Dataset • packaged_foods_india-Ieivcg.csv",
+  "captured_release": "v1 (2026-06-23)",
+  "captured_rows": 852,
+  "homepage_url": "https://data.mendeley.com/datasets/rhswn9z9xr/1",
+  "original_url": "https://data.mendeley.com/public-files/datasets/rhswn9z9xr/files/94594314-2a56-4a69-bd0d-00d4195e49e1/file_downloaded",
+  "acquisition": "https",
+  "artifact_ids": [
+    "mendeley_india_packaged_2"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "Publisher posted the same 852 CSV rows twice, once under each filename. Both deposits retained. Nutrient reference basis is not explicitly specified for all rows. Source_of_Data contains the original source descriptions where published."
+}

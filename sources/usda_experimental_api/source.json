@@ -1,0 +1,14 @@
+{
+  "dataset_id": "usda_experimental_api",
+  "title": "USDA FoodData Central · Experimental Foods (API)",
+  "captured_release": "retrieved 2026-11-29",
+  "captured_rows": 116,
+  "homepage_url": "https://fdc.nal.usda.gov/Experimental_Foods_Documentation/",
+  "original_url": "https://api.nal.usda.gov/fdc/v1/foods/list?dataType=Experimental&pageSize=200",
+  "acquisition": "batched-api",
+  "artifact_ids": [],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "access_note": "API responses were assembled from batches. A stable downloadable response archive was unavailable. The food-level experimental records are retained in SQLite.",
+  "description": "All Experimental studies listed in the API, with full food-detail responses. Original material cited by a study may have separate rights."
+}

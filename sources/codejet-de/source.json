@@ -1,0 +1,15 @@
+{
+  "dataset_id": "codejet-de",
+  "title": "CodeJetNet food-data · DE",
+  "captured_release": "data-20261019-7",
+  "captured_rows": 248697,
+  "homepage_url": "https://github.com/CodeJetNet/food-data/releases/tag/data-20261019-7",
+  "original_url": "https://github.com/CodeJetNet/food-data/releases/download/data-20261019-7/foods-DE.zip",
+  "acquisition": "https",
+  "artifact_ids": [
+    "codejet-de"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "Published subset. Each physical foods row is retained in this release asset, including the same food appearing in different country assets. The publisher pre-merged upstream observations. Portions and extra nutrients are nested with the source food. Per-100 values have source-specific reference basis; the derived schema has no mass-vs-volume field."
+}

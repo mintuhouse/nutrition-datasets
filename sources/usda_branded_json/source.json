@@ -1,0 +1,15 @@
+{
+  "dataset_id": "usda_branded_json",
+  "title": "USDA FoodData Central · Branded Foods (JSON)",
+  "captured_release": "2026-10-29",
+  "captured_rows": 434001,
+  "homepage_url": "https://fdc.nal.usda.gov/download-datasets/",
+  "original_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_branded_food_json_2026-10-29.zip",
+  "acquisition": "https",
+  "artifact_ids": [
+    "usda_branded_json"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "Complete individual food objects from the official bulk JSON array with nested portions, micronutrients, attributes, and update references. SQL macro columns project USDA nutrient IDs 1008 or available 2047 then 2048 (kcal), 1003, 1005, 1004. Branded normalized basis follows the supplied metric serving unit if g or mL."
+}

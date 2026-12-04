@@ -1,0 +1,15 @@
+{
+  "dataset_id": "energize_swiss",
+  "title": "Swiss composition · Energize energize-sfcd.csv",
+  "captured_release": "0a45c38f57b99156a7f8410c0d89139f3ed72497",
+  "captured_rows": 1190,
+  "homepage_url": "https://codeberg.org/epinez/Energize",
+  "original_url": "https://codeberg.org/epinez/Energize/raw/commit/0a45c38f57b99156a7f8410c0d89139f3ed72497/assets/food_databases/sfcd.csv",
+  "acquisition": "https",
+  "artifact_ids": [
+    "energize_swiss"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "Distinct app-distributed CSV. The upstream filename and original strings are retained. Common projection does not infer a mass/volume denominator."
+}

@@ -1,0 +1,8 @@
+{
+  "dataset_id": "community_contributions",
+  "title": "Community-contributed nutrition observations",
+  "homepage_url": "urn:nutrition-index:community",
+  "version": "1",
+  "license": "See the source terms and original evidence accompanying each contribution.",
+  "description": "Repository-maintained, explicitly attributed observations. Each row has its own source URL and stable ordinal."
+}

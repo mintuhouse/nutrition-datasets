@@ -1,0 +1,15 @@
+{
+  "dataset_id": "community_contributions",
+  "format_version": 1,
+  "row_count": 0,
+  "shards": [
+    {
+      "bytes": 115,
+      "path": "rows/0000000001-0000000500.tsv",
+      "rows": 0,
+      "sha256": "da67ebce8ff26e1f875c42caa3e3190202f325314e20cd16f9bfb0dba2be1c88"
+    }
+  ],
+  "source_spec_sha256": "930d65b9dadaa659cc77b7a890fd7505d0606796a412bc0fb67bdbd18b9abbf5",
+  "version": "1"
+}

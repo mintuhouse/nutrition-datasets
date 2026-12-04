@@ -1,0 +1,15 @@
+{
+  "dataset_id": "katori_india",
+  "title": "Katori • Indian food preparations",
+  "captured_release": "2026-11 published data, retrieved 2026-11-29",
+  "captured_rows": 128,
+  "homepage_url": "https://getkatori.com/data",
+  "original_url": "https://getkatori.com/katori-indian-food-dataset.csv",
+  "acquisition": "https",
+  "artifact_ids": [
+    "katori_india"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "Every preparation. The CSV has amounts per serving and per 100 g, including constituent USDA IDs."
+}

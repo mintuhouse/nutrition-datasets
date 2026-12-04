@@ -1,0 +1,910 @@
+{
+  "format_version": 1,
+  "datasets": {
+    "canadian_nutrient_file_2026": {
+      "original_license": "Open Government Licence – Canada",
+      "snapshot_license_label": "Open Government Licence – Canada",
+      "license_urls": [
+        "https://open.canada.ca/en/open-government-licence-canada"
+      ],
+      "evidence_urls": [
+        "https://open.canada.ca/data/en/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109"
+      ],
+      "attribution": "Health Canada. Canadian Nutrient File (2026). Contains information licensed under the Open Government Licence – Canada.",
+      "scope": "Published Canadian Nutrient File. Retain acknowledgement of the information source.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "ciqual_2025_spreadsheet": {
+      "original_license": "Licence Ouverte / Open Licence 2.0 (Etalab)",
+      "snapshot_license_label": "Licence Ouverte / Etalab 2.0",
+      "license_urls": [
+        "https://spdx.org/licenses/etalab-2.0.html"
+      ],
+      "evidence_urls": [
+        "https://doi.org/10.57745/RDMHWY"
+      ],
+      "attribution": "Anses, France (Du Chaffaut, Oseredczuk, Gauvreau-Béziat). Table de composition nutritionnelle des aliments Ciqual 2025, 3 November 2025.",
+      "scope": "Retain the source and date of the current data when republishing the spreadsheet or XML.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "ciqual_2025_xml": {
+      "original_license": "Licence Ouverte / Open Licence 2.0 (Etalab)",
+      "snapshot_license_label": "Licence Ouverte / Etalab 2.0",
+      "license_urls": [
+        "https://spdx.org/licenses/etalab-2.0.html"
+      ],
+      "evidence_urls": [
+        "https://doi.org/10.57745/RDMHWY"
+      ],
+      "attribution": "Anses, France (Du Chaffaut, Oseredczuk, Gauvreau-Béziat). Table de composition nutritionnelle des aliments Ciqual 2025, 3 November 2025.",
+      "scope": "Retain the source and date of the current data when republishing the spreadsheet or XML.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "codejet-au": {
+      "original_license": "ODbL 1.0 (published database)",
+      "snapshot_license_label": "ODbL-1.0",
+      "license_urls": [
+        "https://opendatacommons.org/licenses/odbl/1-0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/CodeJetNet/food-data/blob/data-20261019-7/README.md",
+        "https://github.com/CodeJetNet/food-data/blob/data-20261019-7/LICENSE",
+        "https://github.com/CodeJetNet/food-data/releases/tag/data-20261019-7"
+      ],
+      "attribution": "CodeJetNet · Open Food Facts (ODbL, https://world.openfoodfacts.org) · USDA FoodData Central (public domain, https://fdc.nal.usda.gov)",
+      "scope": "The upstream README applies ODbL to each released database. Maintain the applicable contributor and original upstream terms. Keep the attribution stored in the released database.",
+      "components": [
+        {
+          "source": "Open Food Facts",
+          "license": "ODbL 1.0 (database); DbCL 1.0 (individual contents)",
+          "url": "https://openfoodfacts.github.io/openfoodfacts-server/api/tutorials/license-be-on-the-legal-side/"
+        },
+        {
+          "source": "USDA FoodData Central",
+          "license": "CC0 1.0 (public domain)",
+          "url": "https://fdc.nal.usda.gov/api-guide/"
+        }
+      ],
+      "commercial_scope": "odbl"
+    },
+    "codejet-ca": {
+      "original_license": "ODbL 1.0 (published database)",
+      "snapshot_license_label": "ODbL-1.0",
+      "license_urls": [
+        "https://opendatacommons.org/licenses/odbl/1-0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/CodeJetNet/food-data/blob/data-20261019-7/README.md",
+        "https://github.com/CodeJetNet/food-data/blob/data-20261019-7/LICENSE",
+        "https://github.com/CodeJetNet/food-data/releases/tag/data-20261019-7"
+      ],
+      "attribution": "CodeJetNet · Open Food Facts (ODbL, https://world.openfoodfacts.org) · USDA FoodData Central (public domain, https://fdc.nal.usda.gov)",
+      "scope": "The upstream README applies ODbL to each released database. Maintain the applicable contributor and original upstream terms. Keep the attribution stored in the released database.",
+      "components": [
+        {
+          "source": "Open Food Facts",
+          "license": "ODbL 1.0 (database); DbCL 1.0 (individual contents)",
+          "url": "https://openfoodfacts.github.io/openfoodfacts-server/api/tutorials/license-be-on-the-legal-side/"
+        },
+        {
+          "source": "USDA FoodData Central",
+          "license": "CC0 1.0 (public domain)",
+          "url": "https://fdc.nal.usda.gov/api-guide/"
+        }
+      ],
+      "commercial_scope": "odbl"
+    },
+    "codejet-de": {
+      "original_license": "ODbL 1.0 (published database)",
+      "snapshot_license_label": "ODbL-1.0",
+      "license_urls": [
+        "https://opendatacommons.org/licenses/odbl/1-0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/CodeJetNet/food-data/blob/data-20261019-7/README.md",
+        "https://github.com/CodeJetNet/food-data/blob/data-20261019-7/LICENSE",
+        "https://github.com/CodeJetNet/food-data/releases/tag/data-20261019-7"
+      ],
+      "attribution": "CodeJetNet · Open Food Facts (ODbL, https://world.openfoodfacts.org) · USDA FoodData Central (public domain, https://fdc.nal.usda.gov)",
+      "scope": "The upstream README applies ODbL to each released database. Maintain the applicable contributor and original upstream terms. Keep the attribution stored in the released database.",
+      "components": [
+        {
+          "source": "Open Food Facts",
+          "license": "ODbL 1.0 (database); DbCL 1.0 (individual contents)",
+          "url": "https://openfoodfacts.github.io/openfoodfacts-server/api/tutorials/license-be-on-the-legal-side/"
+        },
+        {
+          "source": "USDA FoodData Central",
+          "license": "CC0 1.0 (public domain)",
+          "url": "https://fdc.nal.usda.gov/api-guide/"
+        }
+      ],
+      "commercial_scope": "odbl"
+    },
+    "codejet-fr": {
+      "original_license": "ODbL 1.0 (published database)",
+      "snapshot_license_label": "ODbL-1.0",
+      "license_urls": [
+        "https://opendatacommons.org/licenses/odbl/1-0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/CodeJetNet/food-data/blob/data-20261019-7/README.md",
+        "https://github.com/CodeJetNet/food-data/blob/data-20261019-7/LICENSE",
+        "https://github.com/CodeJetNet/food-data/releases/tag/data-20261019-7"
+      ],
+      "attribution": "CodeJetNet · Open Food Facts (ODbL, https://world.openfoodfacts.org) · USDA FoodData Central (public domain, https://fdc.nal.usda.gov)",
+      "scope": "The upstream README applies ODbL to each released database. Maintain the applicable contributor and original upstream terms. Keep the attribution stored in the released database.",
+      "components": [
+        {
+          "source": "Open Food Facts",
+          "license": "ODbL 1.0 (database); DbCL 1.0 (individual contents)",
+          "url": "https://openfoodfacts.github.io/openfoodfacts-server/api/tutorials/license-be-on-the-legal-side/"
+        },
+        {
+          "source": "USDA FoodData Central",
+          "license": "CC0 1.0 (public domain)",
+          "url": "https://fdc.nal.usda.gov/api-guide/"
+        }
+      ],
+      "commercial_scope": "odbl"
+    },
+    "codejet-gb": {
+      "original_license": "ODbL 1.0 (published database)",
+      "snapshot_license_label": "ODbL-1.0",
+      "license_urls": [
+        "https://opendatacommons.org/licenses/odbl/1-0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/CodeJetNet/food-data/blob/data-20261019-7/README.md",
+        "https://github.com/CodeJetNet/food-data/blob/data-20261019-7/LICENSE",
+        "https://github.com/CodeJetNet/food-data/releases/tag/data-20261019-7"
+      ],
+      "attribution": "CodeJetNet · Open Food Facts (ODbL, https://world.openfoodfacts.org) · USDA FoodData Central (public domain, https://fdc.nal.usda.gov)",
+      "scope": "The upstream README applies ODbL to each released database. Maintain the applicable contributor and original upstream terms. Keep the attribution stored in the released database.",
+      "components": [
+        {
+          "source": "Open Food Facts",
+          "license": "ODbL 1.0 (database); DbCL 1.0 (individual contents)",
+          "url": "https://openfoodfacts.github.io/openfoodfacts-server/api/tutorials/license-be-on-the-legal-side/"
+        },
+        {
+          "source": "USDA FoodData Central",
+          "license": "CC0 1.0 (public domain)",
+          "url": "https://fdc.nal.usda.gov/api-guide/"
+        }
+      ],
+      "commercial_scope": "odbl"
+    },
+    "codejet-starter": {
+      "original_license": "ODbL 1.0 (published database)",
+      "snapshot_license_label": "ODbL-1.0",
+      "license_urls": [
+        "https://opendatacommons.org/licenses/odbl/1-0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/CodeJetNet/food-data/blob/data-20261019-7/README.md",
+        "https://github.com/CodeJetNet/food-data/blob/data-20261019-7/LICENSE",
+        "https://github.com/CodeJetNet/food-data/releases/tag/data-20261019-7"
+      ],
+      "attribution": "CodeJetNet · Open Food Facts (ODbL, https://world.openfoodfacts.org) · USDA FoodData Central (public domain, https://fdc.nal.usda.gov)",
+      "scope": "The upstream README applies ODbL to each released database. Maintain the applicable contributor and original upstream terms. Keep the attribution stored in the released database.",
+      "components": [
+        {
+          "source": "Open Food Facts",
+          "license": "ODbL 1.0 (database); DbCL 1.0 (individual contents)",
+          "url": "https://openfoodfacts.github.io/openfoodfacts-server/api/tutorials/license-be-on-the-legal-side/"
+        },
+        {
+          "source": "USDA FoodData Central",
+          "license": "CC0 1.0 (public domain)",
+          "url": "https://fdc.nal.usda.gov/api-guide/"
+        }
+      ],
+      "commercial_scope": "odbl"
+    },
+    "codejet-us": {
+      "original_license": "ODbL 1.0 (published database)",
+      "snapshot_license_label": "ODbL-1.0",
+      "license_urls": [
+        "https://opendatacommons.org/licenses/odbl/1-0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/CodeJetNet/food-data/blob/data-20261019-7/README.md",
+        "https://github.com/CodeJetNet/food-data/blob/data-20261019-7/LICENSE",
+        "https://github.com/CodeJetNet/food-data/releases/tag/data-20261019-7"
+      ],
+      "attribution": "CodeJetNet · Open Food Facts (ODbL, https://world.openfoodfacts.org) · USDA FoodData Central (public domain, https://fdc.nal.usda.gov)",
+      "scope": "The upstream README applies ODbL to each released database. Maintain the applicable contributor and original upstream terms. Keep the attribution stored in the released database.",
+      "components": [
+        {
+          "source": "Open Food Facts",
+          "license": "ODbL 1.0 (database); DbCL 1.0 (individual contents)",
+          "url": "https://openfoodfacts.github.io/openfoodfacts-server/api/tutorials/license-be-on-the-legal-side/"
+        },
+        {
+          "source": "USDA FoodData Central",
+          "license": "CC0 1.0 (public domain)",
+          "url": "https://fdc.nal.usda.gov/api-guide/"
+        }
+      ],
+      "commercial_scope": "odbl"
+    },
+    "energize_swiss": {
+      "original_license": "FSVO publisher terms: free use including commercial and scientific use, with source acknowledgement",
+      "snapshot_license_label": "Swiss Federal Food Safety and Veterinary Office attribution; https://www.naehrwertdaten.ch/en/downloads/",
+      "license_urls": [
+        "https://www.naehrwertdaten.ch/en/downloads/"
+      ],
+      "evidence_urls": [
+        "https://www.naehrwertdaten.ch/en/downloads/",
+        "https://codeberg.org/epinez/Energize"
+      ],
+      "attribution": "Federal Food Safety and Veterinary Office (FSVO), Switzerland. Swiss Food Composition Database. CSV supplied by Energize.",
+      "scope": "Original Swiss composition data. Cite FSVO and retain the release, language and redistributor where available.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "foodinfo-harmonized-v1": {
+      "original_license": "CC BY 4.0 for the harmonization; each nutrient value retains its source licence",
+      "snapshot_license_label": "CC-BY-4.0",
+      "license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "https://spdx.org/licenses/etalab-2.0.html",
+        "https://creativecommons.org/licenses/by/3.0/au/",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "evidence_urls": [
+        "https://doi.org/10.5281/zenodo.21527348",
+        "https://food-info.org/data-sources"
+      ],
+      "attribution": "Carter, P. (2026). Food Info Harmonized Food Composition Dataset (v1). Food Info / DCPNET LTD, CC BY 4.0. Contains UK public sector information licensed under the Open Government Licence v3.0; USDA (public domain); ANSES/Ciqual (Licence Ouverte 2.0); FSANZ/AUSNUT (CC BY 3.0 AU).",
+      "scope": "Cite the compiler and the original national source of each value. UK CoFID contains public sector information licensed under the Open Government Licence v3.0.",
+      "components": [
+        {
+          "source": "USDA FoodData Central",
+          "license": "U.S. government public domain / CC0 1.0",
+          "url": "https://fdc.nal.usda.gov/api-guide/"
+        },
+        {
+          "source": "UK CoFID",
+          "license": "Open Government Licence v3.0",
+          "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        },
+        {
+          "source": "ANSES Ciqual",
+          "license": "Licence Ouverte 2.0",
+          "url": "https://spdx.org/licenses/etalab-2.0.html"
+        },
+        {
+          "source": "FSANZ AUSNUT",
+          "license": "CC BY 3.0 Australia",
+          "url": "https://creativecommons.org/licenses/by/3.0/au/"
+        }
+      ],
+      "commercial_scope": "source-data"
+    },
+    "foodrepo-2017-02-09": {
+      "original_license": "CC BY 4.0",
+      "snapshot_license_label": "CC BY 4.0",
+      "license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/digitalepidemiologylab/foodrepo_api#license",
+        "https://github.com/digitalepidemiologylab/foodrepo_api"
+      ],
+      "attribution": "FoodRepo · Digital Epidemiology Lab, EPFL",
+      "scope": "FoodRepo’s published API content. Retain the attribution for this dated snapshot.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "foodrepo-2017-02-22": {
+      "original_license": "CC BY 4.0",
+      "snapshot_license_label": "CC BY 4.0",
+      "license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/digitalepidemiologylab/foodrepo_api#license",
+        "https://github.com/digitalepidemiologylab/foodrepo_api"
+      ],
+      "attribution": "FoodRepo · Digital Epidemiology Lab, EPFL",
+      "scope": "FoodRepo’s published API content. Retain the attribution for this dated snapshot.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "foodrepo-2018-01-08": {
+      "original_license": "CC BY 4.0",
+      "snapshot_license_label": "CC BY 4.0",
+      "license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/digitalepidemiologylab/foodrepo_api#license",
+        "https://github.com/digitalepidemiologylab/foodrepo_api"
+      ],
+      "attribution": "FoodRepo · Digital Epidemiology Lab, EPFL",
+      "scope": "FoodRepo’s published API content. Retain the attribution for this dated snapshot.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "foodyou_swiss_": {
+      "original_license": "FSVO publisher terms: free use including commercial and scientific use, with source acknowledgement",
+      "snapshot_license_label": "Swiss Federal Food Safety and Veterinary Office attribution; https://www.naehrwertdaten.ch/en/downloads/",
+      "license_urls": [
+        "https://www.naehrwertdaten.ch/en/downloads/"
+      ],
+      "evidence_urls": [
+        "https://www.naehrwertdaten.ch/en/downloads/",
+        "https://github.com/maksimowiczm/FoodYou",
+        "https://raw.githubusercontent.com/maksimowiczm/FoodYou/00637df98ef36b6503e796f7d5152275b201022b/app/src/commonMain/composeResources/files/swiss-food-composition-database/COPYRIGHT"
+      ],
+      "attribution": "Federal Food Safety and Veterinary Office (FSVO), Switzerland. Swiss Food Composition Database. CSV supplied by Food You.",
+      "scope": "Original Swiss composition data. Cite FSVO and retain the release, language and redistributor where available.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "foodyou_swiss_de_de": {
+      "original_license": "FSVO publisher terms: free use including commercial and scientific use, with source acknowledgement",
+      "snapshot_license_label": "Swiss Federal Food Safety and Veterinary Office attribution; https://www.naehrwertdaten.ch/en/downloads/",
+      "license_urls": [
+        "https://www.naehrwertdaten.ch/en/downloads/"
+      ],
+      "evidence_urls": [
+        "https://www.naehrwertdaten.ch/en/downloads/",
+        "https://github.com/maksimowiczm/FoodYou",
+        "https://raw.githubusercontent.com/maksimowiczm/FoodYou/00637df98ef36b6503e796f7d5152275b201022b/app/src/commonMain/composeResources/files/swiss-food-composition-database/COPYRIGHT"
+      ],
+      "attribution": "Federal Food Safety and Veterinary Office (FSVO), Switzerland. Swiss Food Composition Database. CSV supplied by Food You.",
+      "scope": "Original Swiss composition data. Cite FSVO and retain the release, language and redistributor where available.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "foodyou_swiss_fr_fr": {
+      "original_license": "FSVO publisher terms: free use including commercial and scientific use, with source acknowledgement",
+      "snapshot_license_label": "Swiss Federal Food Safety and Veterinary Office attribution; https://www.naehrwertdaten.ch/en/downloads/",
+      "license_urls": [
+        "https://www.naehrwertdaten.ch/en/downloads/"
+      ],
+      "evidence_urls": [
+        "https://www.naehrwertdaten.ch/en/downloads/",
+        "https://github.com/maksimowiczm/FoodYou",
+        "https://raw.githubusercontent.com/maksimowiczm/FoodYou/00637df98ef36b6503e796f7d5152275b201022b/app/src/commonMain/composeResources/files/swiss-food-composition-database/COPYRIGHT"
+      ],
+      "attribution": "Federal Food Safety and Veterinary Office (FSVO), Switzerland. Swiss Food Composition Database. CSV supplied by Food You.",
+      "scope": "Original Swiss composition data. Cite FSVO and retain the release, language and redistributor where available.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "foodyou_swiss_it_it": {
+      "original_license": "FSVO publisher terms: free use including commercial and scientific use, with source acknowledgement",
+      "snapshot_license_label": "Swiss Federal Food Safety and Veterinary Office attribution; https://www.naehrwertdaten.ch/en/downloads/",
+      "license_urls": [
+        "https://www.naehrwertdaten.ch/en/downloads/"
+      ],
+      "evidence_urls": [
+        "https://www.naehrwertdaten.ch/en/downloads/",
+        "https://github.com/maksimowiczm/FoodYou",
+        "https://raw.githubusercontent.com/maksimowiczm/FoodYou/00637df98ef36b6503e796f7d5152275b201022b/app/src/commonMain/composeResources/files/swiss-food-composition-database/COPYRIGHT"
+      ],
+      "attribution": "Federal Food Safety and Veterinary Office (FSVO), Switzerland. Swiss Food Composition Database. CSV supplied by Food You.",
+      "scope": "Original Swiss composition data. Cite FSVO and retain the release, language and redistributor where available.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "german_bls_4_0": {
+      "original_license": "CC BY 4.0",
+      "snapshot_license_label": "CC BY 4.0",
+      "license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "evidence_urls": [
+        "https://doi.org/10.25826/Data20251217-134202-0",
+        "https://blsdb.de/download"
+      ],
+      "attribution": "Max Rubner-Institut, Karlsruhe. Bundeslebensmittelschlüssel, version 4.0 (2025).",
+      "scope": "Retain the publisher, release DOI and attribution with reused BLS data.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "katori_india": {
+      "original_license": "CC BY 4.0",
+      "snapshot_license_label": "CC BY 4.0",
+      "license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "evidence_urls": [
+        "https://getkatori.com/data"
+      ],
+      "attribution": "Shivam Verma. Data: Katori Indian food nutrition dataset, getkatori.com/data (CC BY 4.0).",
+      "scope": "Published recipe estimates. Original input tables and external websites have their own terms. Native CSV was reformatted as source-linked TSV.",
+      "components": [],
+      "commercial_scope": "source-data",
+      "starter": true
+    },
+    "keetly_core_65": {
+      "original_license": "CC0 1.0 Universal (independently collected core)",
+      "snapshot_license_label": "CC0 1.0",
+      "license_urls": [
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/kritikachugh/keetly_datasets/blob/34cea82c9810d1be15ccfb01126a36ae146587e9/LICENSE-DATA.md",
+        "https://github.com/kritikachugh/keetly_datasets"
+      ],
+      "attribution": "Keetly / kritikachugh, Keetly Product Dataset independent core.",
+      "scope": "65 independently photographed and transcribed rows from the core CSV.",
+      "components": [],
+      "commercial_scope": "source-data",
+      "starter": true
+    },
+    "keetly_full_200": {
+      "original_license": "ODbL 1.0 (database); DbCL 1.0 (OFF contents); CC0 1.0 (independent Keetly rows)",
+      "snapshot_license_label": "ODbL 1.0 database; contributor and DbCL upstream row rights vary",
+      "license_urls": [
+        "https://opendatacommons.org/licenses/odbl/1-0/",
+        "https://opendatacommons.org/licenses/dbcl/1-0/",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/kritikachugh/keetly_datasets/blob/34cea82c9810d1be15ccfb01126a36ae146587e9/LICENSE-DATA.md",
+        "https://github.com/kritikachugh/keetly_datasets/blob/34cea82c9810d1be15ccfb01126a36ae146587e9/ATTRIBUTION.md",
+        "https://openfoodfacts.github.io/openfoodfacts-server/api/tutorials/license-be-on-the-legal-side/",
+        "https://github.com/kritikachugh/keetly_datasets"
+      ],
+      "attribution": "Keetly / kritikachugh and Open Food Facts contributors.",
+      "scope": "The full database includes 65 independent rows and 135 OFF-derived rows. The provenance column identifies their origins. Original photos follow separate licences.",
+      "components": [],
+      "commercial_scope": "odbl"
+    },
+    "mendeley_india_packaged_1": {
+      "original_license": "CC BY 4.0",
+      "snapshot_license_label": "CC BY 4.0",
+      "license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "evidence_urls": [
+        "https://doi.org/10.17632/rhswn9z9xr.1",
+        "https://data.mendeley.com/datasets/rhswn9z9xr/1"
+      ],
+      "attribution": "Duddela Sai Prashanth, Ananya Devadiga, Saathwik Saathwik, Priya R Kamath and Rakshith Bhandary. Indian Packaged Foods Nutritional Composition Dataset, v1.",
+      "scope": "The two CSVs in this version are indexed independently. Source columns were exported to TSV alongside an index. Retain the five named authors, deposit DOI, licence, and change notice.",
+      "components": [],
+      "commercial_scope": "source-data",
+      "starter": true
+    },
+    "mendeley_india_packaged_2": {
+      "original_license": "CC BY 4.0",
+      "snapshot_license_label": "CC BY 4.0",
+      "license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "evidence_urls": [
+        "https://doi.org/10.17632/rhswn9z9xr.1",
+        "https://data.mendeley.com/datasets/rhswn9z9xr/1"
+      ],
+      "attribution": "Duddela Sai Prashanth, Ananya Devadiga, Saathwik Saathwik, Priya R Kamath and Rakshith Bhandary. Indian Packaged Foods Nutritional Composition Dataset, v1.",
+      "scope": "The two CSVs in this version are indexed independently. Source columns were exported to TSV alongside an index. Retain the five named authors, deposit DOI, licence, and change notice.",
+      "components": [],
+      "commercial_scope": "source-data",
+      "starter": true
+    },
+    "nutrition5k-cafe1": {
+      "original_license": "CC BY 4.0",
+      "snapshot_license_label": "CC BY 4.0",
+      "license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/google-research-datasets/Nutrition5k#license--contact",
+        "https://github.com/google-research-datasets/Nutrition5k"
+      ],
+      "attribution": "Thames et al., Google Research, Nutrition5k (CVPR 2021).",
+      "scope": "The Nutrition5k dataset. This catalogue uses the published tabular ingredients and dish metadata.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "nutrition5k-cafe2": {
+      "original_license": "CC BY 4.0",
+      "snapshot_license_label": "CC BY 4.0",
+      "license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/google-research-datasets/Nutrition5k#license--contact",
+        "https://github.com/google-research-datasets/Nutrition5k"
+      ],
+      "attribution": "Thames et al., Google Research, Nutrition5k (CVPR 2021).",
+      "scope": "The Nutrition5k dataset. This catalogue uses the published tabular ingredients and dish metadata.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "nutrition5k-ingredients": {
+      "original_license": "CC BY 4.0",
+      "snapshot_license_label": "CC BY 4.0",
+      "license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/google-research-datasets/Nutrition5k#license--contact",
+        "https://github.com/google-research-datasets/Nutrition5k"
+      ],
+      "attribution": "Thames et al., Google Research, Nutrition5k (CVPR 2021).",
+      "scope": "The Nutrition5k dataset. This catalogue uses the published tabular ingredients and dish metadata.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "off_world_tsv": {
+      "original_license": "ODbL 1.0 (database); DbCL 1.0 (individual contents)",
+      "snapshot_license_label": "ODbL 1.0 database; DbCL 1.0 individual contents",
+      "license_urls": [
+        "https://opendatacommons.org/licenses/odbl/1-0/",
+        "https://opendatacommons.org/licenses/dbcl/1-0/"
+      ],
+      "evidence_urls": [
+        "https://openfoodfacts.github.io/openfoodfacts-server/api/tutorials/license-be-on-the-legal-side/",
+        "https://world.openfoodfacts.org/data"
+      ],
+      "attribution": "Open Food Facts contributors",
+      "scope": "Product database and fields. Original photos and packaging artwork carry separate rights. Preserve the Open Food Facts attribution, database licence, and applicable derivative-database obligations.",
+      "components": [],
+      "commercial_scope": "odbl"
+    },
+    "opennosh_common_fruits_foods": {
+      "original_license": "CC0 1.0 Universal (original pack contributions); per-record source labels apply",
+      "snapshot_license_label": "CC0 1.0 original pack; per-row source licences retained",
+      "license_urls": [
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/RujitRaval/opennosh/blob/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/LICENSE.md",
+        "https://github.com/RujitRaval/opennosh/blob/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/common-fruits/foods/foods.yaml",
+        "https://github.com/RujitRaval/opennosh"
+      ],
+      "attribution": "Rujit Raval and opennosh contributors. See contributed_by, source_license and source_uri in each observation.",
+      "scope": "Contributor-authored community records. Preserve the credited ingredient sources and any USDA record identifiers.",
+      "components": [
+        {
+          "source": "USDA FoodData Central where identified by the upstream record",
+          "license": "CC0 1.0 (public domain)",
+          "url": "https://fdc.nal.usda.gov/api-guide/"
+        }
+      ],
+      "commercial_scope": "source-data",
+      "starter": true
+    },
+    "opennosh_common_vegetarian_proteins_foods": {
+      "original_license": "CC0 1.0 Universal (original pack contributions); per-record source labels apply",
+      "snapshot_license_label": "CC0 1.0 original pack; per-row source licences retained",
+      "license_urls": [
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/RujitRaval/opennosh/blob/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/LICENSE.md",
+        "https://github.com/RujitRaval/opennosh/blob/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/common-vegetarian-proteins/foods/foods.yaml",
+        "https://github.com/RujitRaval/opennosh"
+      ],
+      "attribution": "Rujit Raval and opennosh contributors. See contributed_by, source_license and source_uri in each observation.",
+      "scope": "Contributor-authored community records. Preserve the credited ingredient sources and any USDA record identifiers.",
+      "components": [
+        {
+          "source": "USDA FoodData Central where identified by the upstream record",
+          "license": "CC0 1.0 (public domain)",
+          "url": "https://fdc.nal.usda.gov/api-guide/"
+        }
+      ],
+      "commercial_scope": "source-data",
+      "starter": true
+    },
+    "opennosh_gujarati_home_cooking_foods": {
+      "original_license": "CC0 1.0 Universal (original pack contributions); per-record source labels apply",
+      "snapshot_license_label": "CC0 1.0 original pack; per-row source licences retained",
+      "license_urls": [
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/RujitRaval/opennosh/blob/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/LICENSE.md",
+        "https://github.com/RujitRaval/opennosh/blob/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/gujarati-home-cooking/foods/foods.yaml",
+        "https://github.com/RujitRaval/opennosh"
+      ],
+      "attribution": "Rujit Raval and opennosh contributors. See contributed_by, source_license and source_uri in each observation.",
+      "scope": "Contributor-authored community records. Preserve the credited ingredient sources and any USDA record identifiers.",
+      "components": [
+        {
+          "source": "USDA FoodData Central where identified by the upstream record",
+          "license": "CC0 1.0 (public domain)",
+          "url": "https://fdc.nal.usda.gov/api-guide/"
+        }
+      ],
+      "commercial_scope": "source-data",
+      "starter": true
+    },
+    "opennosh_indian_staples_north_foods": {
+      "original_license": "CC0 1.0 Universal (original pack contributions); per-record source labels apply",
+      "snapshot_license_label": "CC0 1.0 original pack; per-row source licences retained",
+      "license_urls": [
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/RujitRaval/opennosh/blob/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/LICENSE.md",
+        "https://github.com/RujitRaval/opennosh/blob/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/indian-staples-north/foods/foods.yaml",
+        "https://github.com/RujitRaval/opennosh"
+      ],
+      "attribution": "Rujit Raval and opennosh contributors. See contributed_by, source_license and source_uri in each observation.",
+      "scope": "Contributor-authored community records. Preserve the credited ingredient sources and any USDA record identifiers.",
+      "components": [
+        {
+          "source": "USDA FoodData Central where identified by the upstream record",
+          "license": "CC0 1.0 (public domain)",
+          "url": "https://fdc.nal.usda.gov/api-guide/"
+        }
+      ],
+      "commercial_scope": "source-data",
+      "starter": true
+    },
+    "opennosh_indian_sweets_haldirams_baklava_mix_dry_fruit_tart": {
+      "original_license": "CC0 1.0 Universal (original pack contributions); per-record source labels apply",
+      "snapshot_license_label": "CC0 1.0 original pack; per-row source licences retained",
+      "license_urls": [
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/RujitRaval/opennosh/blob/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/LICENSE.md",
+        "https://github.com/RujitRaval/opennosh/blob/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/indian-sweets/foods/haldirams-baklava-mix-dry-fruit-tart.yaml",
+        "https://github.com/RujitRaval/opennosh"
+      ],
+      "attribution": "Rujit Raval and opennosh contributors. See contributed_by, source_license and source_uri in each observation.",
+      "scope": "Contributor-authored factual label transcriptions. Manufacturer pages and photos are reference-only.",
+      "components": [],
+      "commercial_scope": "source-data",
+      "starter": true
+    },
+    "opennosh_indian_sweets_haldirams_orange_burfee": {
+      "original_license": "CC0 1.0 Universal (original pack contributions); per-record source labels apply",
+      "snapshot_license_label": "CC0 1.0 original pack; per-row source licences retained",
+      "license_urls": [
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/RujitRaval/opennosh/blob/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/LICENSE.md",
+        "https://github.com/RujitRaval/opennosh/blob/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/indian-sweets/foods/haldirams-orange-burfee.yaml",
+        "https://github.com/RujitRaval/opennosh"
+      ],
+      "attribution": "Rujit Raval and opennosh contributors. See contributed_by, source_license and source_uri in each observation.",
+      "scope": "Contributor-authored factual label transcriptions. Manufacturer pages and photos are reference-only.",
+      "components": [],
+      "commercial_scope": "source-data",
+      "starter": true
+    },
+    "opennosh_supplements_and_powders_foods": {
+      "original_license": "CC0 1.0 Universal (original pack contributions); per-record source labels apply",
+      "snapshot_license_label": "CC0 1.0 original pack; per-row source licences retained",
+      "license_urls": [
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "evidence_urls": [
+        "https://github.com/RujitRaval/opennosh/blob/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/LICENSE.md",
+        "https://github.com/RujitRaval/opennosh/blob/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/supplements-and-powders/foods/foods.yaml",
+        "https://github.com/RujitRaval/opennosh"
+      ],
+      "attribution": "Rujit Raval and opennosh contributors. See contributed_by, source_license and source_uri in each observation.",
+      "scope": "Contributor-authored community records. Preserve the credited ingredient sources and any USDA record identifiers.",
+      "components": [
+        {
+          "source": "USDA FoodData Central where identified by the upstream record",
+          "license": "CC0 1.0 (public domain)",
+          "url": "https://fdc.nal.usda.gov/api-guide/"
+        }
+      ],
+      "commercial_scope": "source-data",
+      "starter": true
+    },
+    "packsense_india": {
+      "original_license": "ODbL 1.0 (database); DbCL 1.0 (individual contents)",
+      "snapshot_license_label": "ODbL 1.0 database; DbCL contents",
+      "license_urls": [
+        "https://opendatacommons.org/licenses/odbl/1-0/",
+        "https://opendatacommons.org/licenses/dbcl/1-0/"
+      ],
+      "evidence_urls": [
+        "https://openfoodfacts.github.io/openfoodfacts-server/api/tutorials/license-be-on-the-legal-side/",
+        "https://huggingface.co/datasets/PackSense/packsense-india/tree/78b27c016af681e589795988da447ca37ac5ea75",
+        "https://huggingface.co/datasets/PackSense/packsense-india"
+      ],
+      "attribution": "Open Food Facts contributors · PackSense India extraction",
+      "scope": "Product database and fields. Original photos and packaging artwork carry separate rights. Preserve the Open Food Facts attribution, database licence, and applicable derivative-database obligations.",
+      "components": [
+        {
+          "source": "Open Food Facts",
+          "license": "ODbL 1.0 (database); DbCL 1.0 (individual contents)",
+          "url": "https://openfoodfacts.github.io/openfoodfacts-server/api/tutorials/license-be-on-the-legal-side/"
+        }
+      ],
+      "commercial_scope": "odbl",
+      "starter": true
+    },
+    "swedish_food_agency_20260701_en": {
+      "original_license": "CC BY 4.0",
+      "snapshot_license_label": "CC BY 4.0 (Livsmedelsverket / Swedish Food Agency)",
+      "license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "evidence_urls": [
+        "https://www.livsmedelsverket.se/en/about-us/open-data/food-composition-data/",
+        "https://soknaringsinnehall.livsmedelsverket.se/"
+      ],
+      "attribution": "Livsmedelsverket (Swedish Food Agency)",
+      "scope": "Food composition data. State the Swedish Food Agency as the source and retain the edition and language.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "swedish_food_agency_20260701_sv": {
+      "original_license": "CC BY 4.0",
+      "snapshot_license_label": "CC BY 4.0 (Livsmedelsverket / Swedish Food Agency)",
+      "license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "evidence_urls": [
+        "https://www.livsmedelsverket.se/en/about-us/open-data/food-composition-data/",
+        "https://soknaringsinnehall.livsmedelsverket.se/"
+      ],
+      "attribution": "Livsmedelsverket (Swedish Food Agency)",
+      "scope": "Food composition data. State the Swedish Food Agency as the source and retain the edition and language.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "swiss_71_de": {
+      "original_license": "FSVO publisher terms: free use including commercial and scientific use, with source acknowledgement",
+      "snapshot_license_label": "FSVO: free use with acknowledgement",
+      "license_urls": [
+        "https://www.naehrwertdaten.ch/en/downloads/"
+      ],
+      "evidence_urls": [
+        "https://www.naehrwertdaten.ch/en/downloads/",
+        "https://www.naehrwertdaten.ch/de/downloads/"
+      ],
+      "attribution": "Federal Food Safety and Veterinary Office (FSVO), Switzerland. Swiss Food Composition Database.",
+      "scope": "Original Swiss composition data. Cite FSVO and retain the release, language and redistributor where available.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "swiss_71_en": {
+      "original_license": "FSVO publisher terms: free use including commercial and scientific use, with source acknowledgement",
+      "snapshot_license_label": "FSVO: free use with acknowledgement",
+      "license_urls": [
+        "https://www.naehrwertdaten.ch/en/downloads/"
+      ],
+      "evidence_urls": [
+        "https://www.naehrwertdaten.ch/en/downloads/"
+      ],
+      "attribution": "Federal Food Safety and Veterinary Office (FSVO), Switzerland. Swiss Food Composition Database.",
+      "scope": "Original Swiss composition data. Cite FSVO and retain the release, language and redistributor where available.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "swiss_71_fr": {
+      "original_license": "FSVO publisher terms: free use including commercial and scientific use, with source acknowledgement",
+      "snapshot_license_label": "FSVO: free use with acknowledgement",
+      "license_urls": [
+        "https://www.naehrwertdaten.ch/en/downloads/"
+      ],
+      "evidence_urls": [
+        "https://www.naehrwertdaten.ch/en/downloads/",
+        "https://www.naehrwertdaten.ch/fr/telechargement/"
+      ],
+      "attribution": "Federal Food Safety and Veterinary Office (FSVO), Switzerland. Swiss Food Composition Database.",
+      "scope": "Original Swiss composition data. Cite FSVO and retain the release, language and redistributor where available.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "swiss_71_it": {
+      "original_license": "FSVO publisher terms: free use including commercial and scientific use, with source acknowledgement",
+      "snapshot_license_label": "FSVO: free use with acknowledgement",
+      "license_urls": [
+        "https://www.naehrwertdaten.ch/en/downloads/"
+      ],
+      "evidence_urls": [
+        "https://www.naehrwertdaten.ch/en/downloads/",
+        "https://www.naehrwertdaten.ch/it/downloads/"
+      ],
+      "attribution": "Federal Food Safety and Veterinary Office (FSVO), Switzerland. Swiss Food Composition Database.",
+      "scope": "Original Swiss composition data. Cite FSVO and retain the release, language and redistributor where available.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "usda_all_csv": {
+      "original_license": "CC0 1.0 Universal (public domain)",
+      "snapshot_license_label": "CC0-1.0 / U.S. government public domain",
+      "license_urls": [
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "evidence_urls": [
+        "https://fdc.nal.usda.gov/api-guide/",
+        "https://fdc.nal.usda.gov/download-datasets/"
+      ],
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service, Beltsville Human Nutrition Research Center. FoodData Central.",
+      "scope": "FoodData Central data. Retain USDA’s requested source credit with the release.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "usda_branded_json": {
+      "original_license": "CC0 1.0 Universal (public domain)",
+      "snapshot_license_label": "CC0-1.0 / U.S. government public domain",
+      "license_urls": [
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "evidence_urls": [
+        "https://fdc.nal.usda.gov/api-guide/",
+        "https://fdc.nal.usda.gov/download-datasets/"
+      ],
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service, Beltsville Human Nutrition Research Center. FoodData Central.",
+      "scope": "FoodData Central data. Retain USDA’s requested source credit with the release.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "usda_experimental_api": {
+      "original_license": "CC0 1.0 Universal (public domain)",
+      "snapshot_license_label": "CC0-1.0 / U.S. government public domain",
+      "license_urls": [
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "evidence_urls": [
+        "https://fdc.nal.usda.gov/api-guide/",
+        "https://fdc.nal.usda.gov/Experimental_Foods_Documentation/"
+      ],
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service, Beltsville Human Nutrition Research Center. FoodData Central.",
+      "scope": "FoodData Central data. Retain USDA’s requested source credit with the release.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "usda_fndds_json": {
+      "original_license": "CC0 1.0 Universal (public domain)",
+      "snapshot_license_label": "CC0-1.0 / U.S. government public domain",
+      "license_urls": [
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "evidence_urls": [
+        "https://fdc.nal.usda.gov/api-guide/",
+        "https://fdc.nal.usda.gov/download-datasets/"
+      ],
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service, Beltsville Human Nutrition Research Center. FoodData Central.",
+      "scope": "FoodData Central data. Retain USDA’s requested source credit with the release.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "usda_foundation_json": {
+      "original_license": "CC0 1.0 Universal (public domain)",
+      "snapshot_license_label": "CC0-1.0 / U.S. government public domain",
+      "license_urls": [
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "evidence_urls": [
+        "https://fdc.nal.usda.gov/api-guide/",
+        "https://fdc.nal.usda.gov/download-datasets/"
+      ],
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service, Beltsville Human Nutrition Research Center. FoodData Central.",
+      "scope": "FoodData Central data. Retain USDA’s requested source credit with the release.",
+      "components": [],
+      "commercial_scope": "source-data"
+    },
+    "usda_sr_json": {
+      "original_license": "CC0 1.0 Universal (public domain)",
+      "snapshot_license_label": "CC0-1.0 / U.S. government public domain",
+      "license_urls": [
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "evidence_urls": [
+        "https://fdc.nal.usda.gov/api-guide/",
+        "https://fdc.nal.usda.gov/download-datasets/"
+      ],
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service, Beltsville Human Nutrition Research Center. FoodData Central.",
+      "scope": "FoodData Central data. Retain USDA’s requested source credit with the release.",
+      "components": [],
+      "commercial_scope": "source-data"
+    }
+  }
+}

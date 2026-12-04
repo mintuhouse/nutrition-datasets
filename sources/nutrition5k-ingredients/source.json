@@ -1,0 +1,15 @@
+{
+  "dataset_id": "nutrition5k-ingredients",
+  "title": "Nutrition5k · ingredient reference",
+  "captured_release": "2021-06-16T05:48:01.267Z",
+  "captured_rows": 555,
+  "homepage_url": "https://github.com/google-research-datasets/Nutrition5k",
+  "original_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/metadata/ingredients_metadata.csv",
+  "acquisition": "https",
+  "artifact_ids": [
+    "nutrition5k-ingredients"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "Original Google Nutrition5k per-ingredient reference list."
+}

@@ -1,0 +1,16 @@
+{
+  "dataset_id": "opennosh_indian_staples_north_foods",
+  "title": "opennosh • indian-staples-north • foods.yaml",
+  "captured_release": "e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53",
+  "captured_rows": 60,
+  "homepage_url": "https://github.com/RujitRaval/opennosh",
+  "original_url": "https://raw.githubusercontent.com/RujitRaval/opennosh/e1fb6180db22096db3b1c92bf6ee9ccf4fbaff53/packs/indian-staples-north/foods/foods.yaml",
+  "acquisition": "https",
+  "artifact_ids": [
+    "opennosh-manifest-packs--indian-staples-north",
+    "opennosh_indian_staples_north_foods"
+  ],
+  "license_notice": "LICENSE.md",
+  "raw_directory": "raw/",
+  "description": "Every food in the pinned YAML file. Includes source and portion details. Metadata from pack.yaml."
+}

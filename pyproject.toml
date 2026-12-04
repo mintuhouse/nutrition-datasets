@@ -1,0 +1,44 @@
+[project]
+name = "nutrition-datasets"
+version = "0.1.0"
+description = "Source-linked food data and reproducible nutrition catalogue tools"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = [
+    "ijson>=3.4,<4",
+    "openpyxl>=3.1,<4",
+    "PyYAML>=6,<7",
+    "xlrd>=2.0,<3",
+    "zstandard>=0.25,<0.26",
+]
+
+[project.optional-dependencies]
+cloudflare = ["boto3>=1.40,<2"]
+
+[dependency-groups]
+dev = ["ruff==0.17.6", "ty==0.0.113"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+target-version = "py312"
+extend-exclude = ["data", "local", "release", "upstream-cache"]
+
+[tool.ruff.lint]
+# Check names, control flow and other correctness rules across all importers.
+select = ["E9", "F"]
+
+[tool.ty.src]
+include = [
+    "scripts/bulk_adapters",
+    "scripts/check_maintenance.py",
+    "scripts/import_snapshot.py",
+    "scripts/load_sqlite.py",
+    "scripts/refresh.py",
+    "sources/*/refresh.py",
+]
+
+[tool.ty.environment]
+extra-paths = ["./scripts"]
